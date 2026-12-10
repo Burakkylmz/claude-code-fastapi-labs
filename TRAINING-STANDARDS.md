@@ -7,8 +7,8 @@ Bu doküman, on modülün ortak geliştirme ve doğrulama standardıdır. Eğiti
 - Anlatım, prompt'lar, LAB yönergeleri ve sunumlar Türkçe hazırlanır.
 - Software engineering terimleri, dosya yolları, komutlar ve code identifier'lar İngilizce kalır. Yeni teknik terimler ilk kullanımda kısa bir Türkçe açıklamayla tanıtılır.
 - Katılımcıların teknik seviyesi henüz bilinmediği için ileri Python, FastAPI veya Claude Code bilgisi varsayılmaz. Gerekli ön bilgiler modül başında kısa biçimde verilir; eğitim ayrı bir Python kursuna dönüşmez.
-- On modül, on LAB ve iki günlük eğitim yapısı korunur. Her gün 300 dakika aktif eğitim ve 60 dakika mola planlanır.
-- Her modülde zorunlu uygulama ile zaman kalırsa yapılacak demo ayrılır. Gereksiz teorik tekrar, belge ve dosya oluşturulmaz.
+- On modül, on LAB ve Day 1 / Day 2 organizasyonu korunur. Eğitim materyallerine süre bilgisi, dakika/saat değerleri veya süre planı eklenmez.
+- Her modülde zorunlu uygulama ile opsiyonel demo ayrılır. Gereksiz teorik tekrar, belge ve dosya oluşturulmaz.
 - Claude Code sürümüne bağlı komutlar, permission mode'ları ve configuration seçenekleri eğitimde seçilen sürüm üzerinde doğrulanır.
 
 ## 2. Modül dosya standardı
@@ -19,7 +19,7 @@ Bu doküman, on modülün ortak geliştirme ve doğrulama standardıdır. Eğiti
 | `LAB.md` | Senaryo, başlangıç durumu, görevler, kapsam, acceptance criteria, doğrulama ve recovery |
 | `PROMPTS.md` | Sıralı ve doğrudan kopyalanabilir prompt'lar, mode, izinler, gözlemler ve durma koşulları |
 | `EXPECTED-OUTPUTS.md` | Beklenen davranışlar, kanıtlar, kabul koşulları ve örnek çıktı |
-| `INSTRUCTOR-GUIDE.md` | Hazırlık, süre dağılımı, demo sırası, tartışma soruları, sık karşılaşılan sorunlar ve fallback |
+| `INSTRUCTOR-GUIDE.md` | Hazırlık, demo sırası, tartışma soruları, sık karşılaşılan sorunlar ve fallback |
 | `PRESENTATION.pptx` | Kavramsal anlatım, görsel akışlar, temel örnekler, LAB geçişi ve özet |
 
 Dosyalar ilgili modül geliştirilirken oluşturulur. Boş placeholder dosyaları veya her LAB için ayrı uygulama repository'si oluşturulmaz.
@@ -171,7 +171,7 @@ uv run --locked pytest -q
 
 ## 8. Instructor Guide standardı
 
-Eğitmen rehberi katılımcı dokümanını tekrar etmemelidir. Modül süresi, hazırlık kontrolleri, zorunlu demo ve opsiyonel uygulamalar, her prompt'ta dikkat edilecek agent davranışı, tartışma soruları, sık karşılaşılan hatalar ve güvenli recovery adımlarını içermelidir.
+Eğitmen rehberi katılımcı dokümanını tekrar etmemelidir. Hazırlık kontrolleri, zorunlu demo ve opsiyonel uygulamalar, her prompt'ta dikkat edilecek agent davranışı, tartışma soruları, sık karşılaşılan hatalar ve güvenli recovery adımlarını içermelidir.
 
 Katılımcıların seviyesine göre kısa kavram hatırlatmaları yapılabilir. Bir LAB'da sorun yaşayan katılımcının sonraki LAB'a geçebilmesi için doğrulanmış bir başlangıç noktası hazırlanır. Bu noktalar geliştirme ve rehearsal sırasında oluşturulur; hazır olmadıkları halde mevcut gösterilmez.
 
@@ -181,7 +181,7 @@ Katılımcıların seviyesine göre kısa kavram hatırlatmaları yapılabilir. 
 - Slaytlar Türkçe anlatım ve İngilizce teknik terminoloji içerir.
 - Her slayt tek ana fikir etrafında oluşturulur. Uzun prompt'lar, terminal çıktıları ve kod blokları yerine kısa örnek ve akış diyagramları kullanılır; tam içerik ilgili Markdown dosyasına bağlanır.
 - Akış: öğrenme hedefi → kavram → çalışma mekanizması → gerçek uygulama örneği → risk ve kontrol → LAB geçişi → özet.
-- Slayt sayısı modül süresine göre belirlenir; LAB süresi korunur.
+- Slayt sayısı öğrenme hedefleri ve zorunlu LAB kapsamına göre belirlenir.
 - Rehearsal sırasında okunabilirlik, taşma, bağlantılar ve teknik içerik kontrol edilir.
 
 ## 10. Güvenlik, baseline ve Definition of Done
@@ -196,7 +196,7 @@ Bir modülün tamamlanma koşulları:
 - [ ] Öğrenme hedefleri ve LAB görevleri ölçülebilir.
 - [ ] Prompt sırası, izinler ve durma koşulları açık.
 - [ ] Acceptance criteria ve beklenen çıktılar eşleşiyor.
-- [ ] Zorunlu LAB süresi modülün zaman bütçesine uygun.
+- [ ] Zorunlu ve opsiyonel LAB görevleri açıkça ayrılmış; kapsam öğrenme hedefleriyle uyumlu.
 - [ ] Rehearsal ile komutlar, güvenlik sınırları, recovery ve çıktılar doğrulandı.
 - [ ] Sunum görüntülenerek kontrol edildi; modül bağlantıları çalışıyor.
 - [ ] Eğitmen incelemesi ve insan kabulü tamamlandı.

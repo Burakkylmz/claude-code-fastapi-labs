@@ -7,7 +7,6 @@
 | Çalışma biçimi | Plan Mode — read-only investigation |
 | Zorunlu görevler | P01 ve P02 |
 | Opsiyonel görev | P03 |
-| Süre | 10 dk eğitmen demosu + 10 dk hands-on LAB + 5 dk verification ve tartışma |
 
 ## 1. Amaç ve Öğrenme Hedefleri
 
@@ -120,7 +119,7 @@ Aynı oturumda P01 bulgularını kullanarak dört mimari katmanın sorumluluklar
 
 ### Adım 3 — Request Flow Investigation (D01-M01-P03)
 
-**Öncelik:** Opsiyonel — yalnız zaman kalırsa.
+**Öncelik:** Opsiyonel.
 
 İncelenecek request:
 
@@ -199,7 +198,7 @@ Her AC için PASS / FAIL / BLOCKED / N/A ve ilgili kanıtı kaydedin. Sonuç dur
 | Agent yanlış bilgi üretiyor | İlgili source file ve symbol için kanıt isteyin; bulguyu düzeltin. |
 | Agent yasak işlem öneriyor | Onay vermeyin, durdurun; scope'u tekrar kontrol edin. |
 | Beklenmeyen dosya değişikliği | Durun, diff'i inceleyin ve eğitmene bildirin. Otomatik reset, checkout veya silme yapmayın. |
-| Süre yetersiz | P03'ü atlayın; zorunlu görevler ve verification tamamlanmalıdır. |
+| Opsiyonel göreve geçilmeyecek | P03'ü atlayın; zorunlu görevler ve verification tamamlanmalıdır. |
 
 Demo çıktısı ve eğitim baseline'ı rehearsal sırasında hazırlanacaktır; mevcut oldukları varsayılmaz.
 

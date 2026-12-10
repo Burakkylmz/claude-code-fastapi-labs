@@ -10,9 +10,6 @@ Bu repository bir uygulama geliştirme projesi değildir. Eğitim materyallerini
 
 | Özellik | Açıklama |
 |---|---|
-| Eğitim süresi | 2 gün |
-| Günlük süre | 6 saat |
-| Toplam süre | 12 saat |
 | Modül sayısı | 10 |
 | LAB sayısı | 10 |
 | Eğitim dili | Türkçe |

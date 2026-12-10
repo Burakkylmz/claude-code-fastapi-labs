@@ -5,7 +5,6 @@ Claude Code'un bir developer görevini nasıl analiz ettiğini, araçları nası
 | Bilgi | Değer |
 |---|---|
 | Eğitim günü | Day 1 |
-| Süre | 45 dakika |
 | Uygulama | LAB 01 — Repository Investigation |
 | Application repository | [Order Management API](https://github.com/Burakkylmz/order-management-api) |
 | Çalışma modu | Plan Mode |
@@ -150,7 +149,7 @@ Senaryo: Yeni bir software engineer, Order Management API repository'sine katıl
 |---|---|---|
 | D01-M01-P01 | Repository Discovery — high-level working map | Zorunlu |
 | D01-M01-P02 | Architecture Discovery — katmanlar ve dependency yönleri | Zorunlu |
-| D01-M01-P03 | Request Flow Investigation — order confirmation akışı | Zaman kalırsa |
+| D01-M01-P03 | Request Flow Investigation — order confirmation akışı | Opsiyonel |
 
 Odaklanılacak endpoint: `POST /api/v1/orders/{order_id}/confirm`.
 
@@ -158,21 +157,9 @@ Beklenen çıktı, dosya yolları ve ilgili symbols ile desteklenen bir investig
 
 Source code veya configuration değiştirilmez; dependency kurulmaz, test çalıştırılmaz, harici sistemlere erişilmez (Claude hizmetinin normal çalışması hariç), commit veya push yapılmaz. Yalnızca izin verilen read-only inceleme ve Git durum kontrolü gerçekleştirilir.
 
-Ayrıntılı görevler, acceptance criteria ve recovery adımları bu modülün `LAB.md` dosyasında hazırlanacaktır. Prompt'lar `PROMPTS.md`, doğrulama örnekleri `EXPECTED-OUTPUTS.md` içinde yer alacaktır.
+Ayrıntılı görevler, acceptance criteria ve recovery adımları [LAB.md](LAB.md) dosyasında yer alır. Prompt'lar `PROMPTS.md`, doğrulama örnekleri `EXPECTED-OUTPUTS.md` içinde yer alacaktır.
 
-## 11. Süre planı
-
-| Etkinlik | Süre |
-|---|---:|
-| Teorik anlatım | 20 dk |
-| Eğitmen demosu | 10 dk |
-| Hands-on LAB | 10 dk |
-| Verification ve tartışma | 5 dk |
-| **Toplam** | **45 dk** |
-
-P01 ve P02 zorunlu uygulamalardır. P03, katılımcıların ilerleme hızına göre opsiyonel uygulanır. Ayrıntılı request flow incelemesi diğer zorunlu etkinliklerin süresini azaltmamalıdır.
-
-## 12. Modül özeti
+## 11. Modül özeti
 
 ```text
 Developer Task
@@ -194,4 +181,4 @@ Claude Code'un ürettiği sonucun yanında hangi bilgiyi nasıl bulduğunu ve ha
 
 ## Geliştirme durumu
 
-Bu doküman modülün tasarım ve kavramsal anlatım aşamasını tamamlar. LAB, prompt'lar, expected outputs, sunum ve instructor guide henüz hazırlanacak; Claude Code sürümü, başlangıç ref'i ve çalışma sonuçları rehearsal sırasında doğrulanacaktır.
+Bu doküman modülün tasarım ve kavramsal anlatım aşamasını tamamlar. LAB dokümanı hazırdır; prompt'lar, expected outputs, sunum ve instructor guide henüz hazırlanacak; Claude Code sürümü, başlangıç ref'i ve çalışma sonuçları rehearsal sırasında doğrulanacaktır.
