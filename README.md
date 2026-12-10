@@ -1,0 +1,332 @@
+# Agentic Software Engineering with Claude Code
+
+Bu repository, **Claude Code ile Agentic Software Engineering Eğitimi** kapsamında kullanılan eğitim materyallerini, demo senaryolarını, prompt'ları ve uygulamalı LAB çalışmalarını içerir.
+
+Eğitimin temel amacı, Claude Code'u yalnızca bir kod üretme aracı olarak değil; kontrollü, güvenli, doğrulanabilir ve sürdürülebilir bir yazılım geliştirme sürecinin parçası olarak kullanmayı öğretmektir.
+
+Bu repository bir uygulama geliştirme projesi değildir. Eğitim materyallerini ve uygulama senaryolarını içeren bir **Training Companion Repository** olarak tasarlanmıştır.
+
+## Eğitim Bilgileri
+
+| Özellik | Açıklama |
+|---|---|
+| Eğitim süresi | 2 gün |
+| Günlük süre | 6 saat |
+| Toplam süre | 12 saat |
+| Aktif eğitim süresi | 10 saat |
+| Modül sayısı | 10 |
+| LAB sayısı | 10 |
+| Eğitim dili | Türkçe |
+| Eğitim yöntemi | Teorik anlatım, canlı demo ve uygulamalı LAB |
+| Eğitim uygulaması | Order Management API |
+
+## Eğitim Hedefleri
+
+Eğitim sonunda katılımcıların aşağıdaki konularda bilgi ve uygulama deneyimi kazanması hedeflenmektedir:
+
+- Claude Code Architecture ve Agentic Harness çalışma prensiplerini anlamak.
+- Agentic Loop ve Tool Calling mekanizmalarını anlamak.
+- Context Window ve Session Management süreçlerini yönetmek.
+- Permission ve Security sınırlarını belirlemek.
+- `CLAUDE.md` ve project-level rules oluşturmak.
+- Kontrollü bir Agentic Software Engineering Workflow uygulamak.
+- Subagents ile görev delegasyonu gerçekleştirmek.
+- Skills ile tekrar kullanılabilir engineering workflow'ları geliştirmek.
+- Hooks ile otomatik engineering kontrolleri oluşturmak.
+- Model Context Protocol (MCP) üzerinden harici sistemlerle kontrollü şekilde etkileşim kurmak.
+- Test, debugging, code review ve Git süreçlerini Claude Code ile yönetmek.
+
+## Eğitim Yapısı
+
+```text
+Understand the Agent
+         ↓
+Control the Agent
+         ↓
+Control the Engineering Change
+         ↓
+Control the Delivery System
+```
+
+Eğitim boyunca birbirinden bağımsız uygulamalar yerine tek bir application repository kullanılmaktadır.
+
+Her modül, önceki modüllerde kazanılan bilgi ve engineering capability'leri kullanarak ilerler.
+
+## Day 1 — Claude Code Foundations and Engineering Workflow
+
+Birinci günün amacı Claude Code'un çalışma prensiplerini anlamak, agent davranışını kontrol etmek ve güvenli bir yazılım geliştirme workflow'u oluşturmaktır.
+
+| Module | Konu | LAB |
+|---|---|---|
+| M01 | Claude Code Architecture & Agentic Harness | Repository Investigation |
+| M02 | Context Engineering & Session Management | Context Optimization Experiment |
+| M03 | Permissions, Security & Recovery | Secure Development Environment |
+| M04 | CLAUDE.md & Project Configuration | Project Instruction System |
+| M05 | Agentic Software Engineering Workflow | Controlled Feature Development |
+
+### Day 1 Mental Model
+
+```text
+M01 → Understand the Agent
+M02 → Control its Context
+M03 → Control its Boundaries
+M04 → Define Project Instructions
+M05 → Control the Engineering Change
+```
+
+## Day 2 — Advanced Claude Code Engineering Capabilities
+
+İkinci günün amacı Claude Code'un genişletilebilir yapısını kullanarak tekrar kullanılabilir, otomatik ve kontrollü engineering workflow'ları oluşturmaktır.
+
+| Module | Konu | LAB |
+|---|---|---|
+| M06 | Subagents & Task Delegation | Specialized Engineering Agents |
+| M07 | Skills & Reusable Engineering Workflows | Reusable Code Review Skill |
+| M08 | Hooks & Automated Quality Gates | Automated Engineering Controls |
+| M09 | Model Context Protocol (MCP) | External System Integration |
+| M10 | Integrated Agentic Software Engineering Project | Order Cancellation Feature |
+
+### Day 2 Mental Model
+
+```text
+M06 → Delegate Engineering Tasks
+M07 → Reuse Engineering Knowledge
+M08 → Automate Engineering Controls
+M09 → Integrate External Systems
+M10 → Deliver a Verified Engineering Change
+```
+
+## Training Application
+
+Eğitim boyunca aşağıdaki application repository kullanılmaktadır:
+
+[Order Management API](https://github.com/Burakkylmz/order-management-api)
+
+Order Management API, perakende sektöründeki sipariş yönetimi süreçlerini modelleyen FastAPI tabanlı bir REST API uygulamasıdır.
+
+Uygulama aşağıdaki business domain'leri içerir:
+
+- Customer Management
+- Product Management
+- Order Management
+- Order Item Management
+
+### Technology Stack
+
+| Alan | Teknoloji |
+|---|---|
+| Programming Language | Python 3.14 |
+| Web Framework | FastAPI |
+| Validation | Pydantic |
+| ORM | SQLAlchemy |
+| Database | SQLite |
+| Database Migration | Alembic |
+| Testing | Pytest |
+| Code Quality | Ruff |
+| Static Type Checking | mypy |
+| Dependency Management | uv |
+| Containerization | Docker |
+| Version Control | Git / GitHub |
+| Continuous Integration | GitHub Actions |
+
+### Application Architecture
+
+```text
+Presentation Layer
+        ↓
+Application Layer
+        ↓
+Domain Layer
+
+Infrastructure Layer
+        ↓
+Application Contracts / Domain Layer
+```
+
+Order Management API, Layered Architecture yaklaşımını ve aşağıdaki software engineering pattern'lerini kullanmaktadır:
+
+- Repository Pattern
+- Unit of Work Pattern
+- Data Mapper Pattern
+- Service Layer Pattern
+- Aggregate Root Pattern
+- Dependency Injection
+
+Bu mimari, Claude Code ile gerçekçi repository investigation, implementation planning, feature development, testing ve code review çalışmaları gerçekleştirmek için kullanılmaktadır.
+
+**Eğitimin ana konusu FastAPI veya Python değildir. Order Management API, Claude Code yeteneklerini uygulamalı olarak incelemek için kullanılan eğitim aracıdır.**
+
+## Repository Structure
+
+Repository'nin hedeflenen yapısı aşağıdaki gibidir:
+
+```text
+claude-code-fastapi-labs/
+├── README.md
+├── day-1/
+│   ├── README.md
+│   ├── module-01/
+│   ├── module-02/
+│   ├── module-03/
+│   ├── module-04/
+│   └── module-05/
+├── day-2/
+│   ├── README.md
+│   ├── module-06/
+│   ├── module-07/
+│   ├── module-08/
+│   ├── module-09/
+│   └── module-10/
+└── assets/
+```
+
+## Module Structure
+
+Her modül aşağıdaki standart yapıyı takip eder:
+
+| Dosya | Amaç |
+|---|---|
+| `README.md` | Modül içeriği ve öğrenme hedefleri |
+| `LAB.md` | Uygulama senaryosu, görevler ve acceptance criteria |
+| `PROMPTS.md` | Claude Code ile kullanılacak prompt'lar |
+| `EXPECTED-OUTPUTS.md` | Beklenen davranışlar ve verification evidence |
+| `INSTRUCTOR-GUIDE.md` | Eğitmen uygulama rehberi |
+| `PRESENTATION.pptx` | Teorik eğitim sunumu |
+
+Modülün ihtiyaçlarına göre ek fixture, script ve reference dosyaları bulunabilir.
+
+## Recommended Environment
+
+Uygulamalı çalışmalar için aşağıdaki geliştirme ortamının hazırlanması önerilmektedir:
+
+- Claude Code
+- Python 3.14
+- uv
+- Git
+- GitHub Account
+- Visual Studio Code veya tercih edilen bir IDE
+- Terminal / PowerShell
+- Docker ve Docker Compose — ilgili container çalışmaları için
+
+Claude Code kurulumu, authentication işlemleri ve uygulama ortamı kontrolleri eğitim öncesinde tamamlanmalıdır.
+
+Gerekli Claude Code sürümü ve desteklenen özellikler eğitim öncesinde doğrulanacaktır.
+
+## Engineering Workflow
+
+Eğitim boyunca aşağıdaki temel engineering workflow uygulanmaktadır:
+
+```text
+Requirements
+     ↓
+Explore
+     ↓
+Plan
+     ↓
+Human Approval
+     ↓
+Implement
+     ↓
+Verify
+     ↓
+Review
+     ↓
+Human Acceptance
+     ↓
+Commit
+```
+
+Claude Code tarafından oluşturulan planlar, kodlar ve engineering kararları otomatik olarak doğru kabul edilmez.
+
+Her engineering change aşağıdaki kanıtlarla değerlendirilir:
+
+- Acceptance Criteria
+- Automated Test Results
+- Regression Test Results
+- Static Analysis Results
+- Git Diff
+- Code Review Findings
+- Human Acceptance
+
+## Core Principles
+
+```text
+Agentic ≠ Autonomous
+
+LLM ≠ Agent
+
+Agent ≠ Harness
+
+More Context ≠ Better Context
+
+Capability ≠ Authorization
+
+Accessible ≠ Authorized
+
+Plan Ready ≠ Execution Approved
+
+Working Code ≠ Verified Code
+
+Passing Tests ≠ Complete Verification
+
+Task Completed ≠ Human Accepted
+```
+
+Eğitim boyunca temel yaklaşım:
+
+```text
+Understand before changing.
+
+Plan before implementing.
+
+Verify before accepting.
+
+Review before committing.
+```
+
+## Security and Governance
+
+Eğitim kapsamında gerçekleştirilen bütün uygulamalarda aşağıdaki kurallar geçerlidir:
+
+- Yalnızca synthetic data kullanılır.
+- Gerçek müşteri verileri kullanılmaz.
+- API key, access token, credential veya secret değerleri paylaşılmaz.
+- Production sistemlerine bağlantı kurulmaz.
+- Harici sistemlerle etkileşim kontrollü ve yetkilendirilmiş şekilde gerçekleştirilir.
+- Destructive command'lar ve riskli Git işlemleri açık insan onayı olmadan gerçekleştirilmez.
+- Mevcut testler, yalnızca başarılı sonuç elde etmek amacıyla devre dışı bırakılmaz.
+- Application repository üzerinde yapılan değişiklikler belirlenen scope içerisinde tutulur.
+- Commit, push ve merge gibi işlemler ilgili yetki ve approval sınırlarına tabidir.
+
+## How to Use This Repository
+
+Eğitim materyalleri modül sırasına göre takip edilmelidir.
+
+Her modül için:
+
+1. Modülün `README.md` dosyasını inceleyin.
+2. Teorik eğitim içeriğini takip edin.
+3. `LAB.md` dosyasındaki uygulama senaryosunu okuyun.
+4. `PROMPTS.md` içerisindeki prompt'ları ilgili sırayla kullanın.
+5. Claude Code'un davranışlarını ve ürettiği sonuçları gözlemleyin.
+6. Sonuçları `EXPECTED-OUTPUTS.md` ile karşılaştırın.
+7. Verification adımlarını tamamlayın.
+
+Claude Code, model version, context, configuration ve repository state gibi faktörlere bağlı olarak farklı sonuçlar üretebilir.
+
+Bu nedenle üretilen çıktıların birebir aynı olması beklenmez. Önemli olan doğru engineering behavior, scope control ve verification evidence'ın sağlanmasıdır.
+
+## Repository Status
+
+```text
+Day 1 — Planned
+Day 2 — Planned
+Integrated LAB — Planned
+Technical Verification — Pending
+```
+
+Eğitim materyalleri modül bazlı ve kontrollü bir geliştirme süreciyle hazırlanacaktır.
+
+## Final Principle
+
+> Claude Code engineering süreçlerini hızlandırır. İnsanlar gereksinimleri tanımlar, yetki sınırlarını belirler, engineering evidence'ı değerlendirir ve nihai kararların sorumluluğunu taşır.
