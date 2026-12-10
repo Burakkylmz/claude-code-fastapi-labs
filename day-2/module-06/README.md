@@ -370,7 +370,7 @@ Consolidated Engineering Review Report; actual baseline, path, reviewer invocati
 
 P03'te yalnız üç approved file oluşturulur. P04–P07 source/configuration edits, tests, migration, shell, external operations ve Git mutation içermez. Primary tool restrictions review başlamadan doğrulanır. Agent discovery veya capability evidence eksikse P05'e geçilmez.
 
-LAB 06'nın 22 measurable Acceptance Criteria'sı, exact setup/recovery ve evidence procedures Step 03'te LAB.md içinde tanımlanacaktır. Structured prompts Step 04'te, expected outputs Step 05'te hazırlanacaktır. Henüz mevcut olmayan materyallere broken link eklenmez.
+[LAB 06](LAB.md) 22 measurable Acceptance Criteria, exact setup/recovery ve evidence procedures içerir. [PROMPTS.md](PROMPTS.md) seven stages ve nine copyable prompt block; [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) source-backed references, illustrative examples ve actual evidence templates sağlar.
 
 ## 13. Risks, Limitations ve Recovery
 
@@ -449,18 +449,30 @@ Delegation, engineering sorumluluğunun devri değildir. Primary Agent orkestras
 
 Claude Code capability açıklamaları official documentation üzerinden 2026-12-10 tarihinde kontrol edilmiştir. Installed CLI version, effective settings, actual invocation ve permission behavior technical rehearsal sırasında doğrulanacaktır.
 
-[Ana Sayfa](../../README.md) · [Day 1 — Modül Rehberi](../../day-1/README.md)
+[Ana Sayfa](../../README.md) · [Day 1 — Modül Rehberi](../../day-1/README.md) · [Day 2 — Modül Rehberi](../README.md)
 
 ## Geliştirme durumu
 
-| Materyal | Durum |
+| Materyal | Kullanım |
 |---|---|
-| README.md | Step 02 — hazır |
-| LAB.md | Step 03 — bekliyor |
-| PROMPTS.md | Step 04 — bekliyor |
-| EXPECTED-OUTPUTS.md | Step 05 — bekliyor |
-| PRESENTATION.pptx | Step 06 — bekliyor (24 slide planı) |
-| INSTRUCTOR-GUIDE.md | Step 07 — bekliyor |
-| Cross-document verification ve navigation | Step 08 — bekliyor |
+| [LAB.md](LAB.md) | Three exact candidate definitions, seven stages, 22 AC |
+| [PROMPTS.md](PROMPTS.md) | Nine copyable blocks; independent P05-A/B/C |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | 13 BR, 5 FB, 11 reference scenarios ve actual evidence templates |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | 24 slide; 492 editable native shapes |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | 24 slide mapping; 9 mandatory ve 1 optional demo |
 
-**Content development: IN PROGRESS. Technical rehearsal: PENDING. M05 committed baseline: NOT VERIFIED. Fallback readiness: NOT VERIFIED.** Bu README theory ve approved module scope'u açıklar; actual agent definition creation, runtime delegation, review result veya application acceptance kanıtı değildir.
+| Content verification | Durum |
+|---|---|
+| Altı modül materyali ve navigation | Tamamlandı |
+| BR / FB requirement equivalence | 13 / 5 |
+| Exact AC matrix ve prompt traceability | 22 / 22 |
+| Structured prompt fields | 9 block × 7 field |
+| Exact agent definition equivalence | 3 / 3 |
+| Instructor slide / demo coverage | 24 / 10 |
+| PowerPoint package integrity | Doğrulandı; 57 ZIP entries, 24 slide, 492 native shapes |
+| PowerPoint visual acceptance | Bekliyor |
+| Application usage permission ve actual PRIMARY / FALLBACK readiness | Bekliyor |
+| Effective capability enforcement, actual named invocations, review evidence | Bekliyor |
+| Technical rehearsal, G4 human acceptance ve M07 handoff | Bekliyor |
+
+**Content development: COMPLETE. GitHub integration: COMPLETE. Technical rehearsal: PENDING. Visual acceptance: PENDING. M05 committed baseline: NOT VERIFIED. Fallback readiness: NOT VERIFIED. M07 handoff: NOT READY.** Bu kapanış training repository materyallerine aittir. Application source, tests, migrations ve Claude Code configuration değiştirilmemiştir; actual agent invocation, review result veya human acceptance kanıtı değildir. G5 application delivery NOT AUTHORIZED.

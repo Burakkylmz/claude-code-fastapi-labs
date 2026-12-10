@@ -78,11 +78,13 @@ M05 → Control the Engineering Change
 
 | Module | Konu | LAB |
 |---|---|---|
-| M06 | Subagents & Task Delegation | Specialized Engineering Agents |
+| [M06](day-2/module-06/README.md) | Subagents & Task Delegation | [Specialized Engineering Agents](day-2/module-06/LAB.md) |
 | M07 | Skills & Reusable Engineering Workflows | Reusable Code Review Skill |
 | M08 | Hooks & Automated Quality Gates | Automated Engineering Controls |
 | M09 | Model Context Protocol (MCP) | External System Integration |
 | M10 | Integrated Agentic Software Engineering Project | Order Cancellation Feature |
+
+[Day 2 — Modül Rehberi](day-2/README.md)
 
 ### Day 2 Mental Model
 
@@ -318,12 +320,12 @@ Bu nedenle üretilen çıktıların birebir aynı olması beklenmez. Önemli ola
 
 ```text
 Day 1 — M01–M05 içerik hazır; technical rehearsal bekliyor
-Day 2 — M06–M10 planlandı
+Day 2 — M06 içerik hazır; M07–M10 planlandı
 Integrated LAB — M10 kapsamında planlandı
 Technical Rehearsal — Pending
 ```
 
-M01–M05 için altışar modül dosyası hazırdır; Day 1 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır (30 materyal). M01 PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. M02–M05 PowerPoint görsel kontrolü beklemektedir. Beş modül için Claude Code rehearsal, final application baseline ve nihai teknik kabul beklemektedir. M04 → M05 instruction handoff ve M05 → M06 committed feature handoff gerçek verification ve ayrı insan kararları gerektirir. Day 2 içerik geliştirmesi henüz başlamamıştır.
+M01–M05 için altışar modül dosyası hazırdır; Day 1 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır (30 materyal). M01 PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. M02–M05 PowerPoint görsel kontrolü beklemektedir. Beş modül için Claude Code rehearsal, final application baseline ve nihai teknik kabul beklemektedir. M04 → M05 instruction handoff ve M05 → M06 committed feature handoff gerçek verification ve ayrı insan kararları gerektirir. M06 için altı modül materyali ve Day 2 navigation hazırdır; toplam 36 modül materyali mevcuttur. M06 static cross-document ve PowerPoint package integrity doğrulanmıştır. M06 PowerPoint visual acceptance, actual M05 committed baseline veya ayrı approved fallback, effective permissions, actual reviewer invocation, technical rehearsal, G4 human acceptance ve M07 handoff beklemektedir. M07–M10 içerik geliştirmesi plan aşamasındadır. Content completion, runtime readiness veya nihai teknik kabul değildir.
 
 ## Final Principle
 

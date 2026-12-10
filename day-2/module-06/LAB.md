@@ -184,7 +184,7 @@ Setup'da Write tool broad filesystem capability olabilir. İnsan her exact path/
 
 ## 5. Uygulama Adımları
 
-Structured prompt metinleri Step 04'te PROMPTS.md içinde hazırlanacaktır. Bu doküman participant task, definition content, gates, observation ve stop conditions'ı belirler; henüz olmayan dosyaya link vermez.
+Structured prompt metinleri [PROMPTS.md](PROMPTS.md) içindedir. Bu doküman participant task, definition content, gates, observation ve stop conditions'ı belirler. P05-A/B/C aynı stage'in üç ayrı copyable block'udur.
 
 ```mermaid
 flowchart TD
@@ -511,7 +511,7 @@ Human decision: ACCEPTED / NOT ACCEPTED / PENDING ve gerekçe. M07 handoff ayrı
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Step 05'te EXPECTED-OUTPUTS.md source-backed references ve ayrıntılı evidence templates içerecektir. Aşağıdaki kayıtlar henüz actual execution result değildir.
+[EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) source-backed references ve ayrıntılı evidence templates içerir. Aşağıdaki kayıtlar henüz actual execution result değildir.
 
 ### 7.1 Evidence register
 
