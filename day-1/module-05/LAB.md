@@ -248,7 +248,7 @@ Tool permissions ayrı, task scope ayrı. Broad shell approval, bypass, persiste
 
 ## 5. Uygulama Adımları
 
-Prompt blocks sonraki PROMPTS.md adımında hazırlanacaktır. Aşağıdaki sequence, approval boundaries ve expected observations sabittir.
+Prompt blocks [PROMPTS.md](PROMPTS.md) içinde yer alır. Aşağıdaki sequence, approval boundaries ve expected observations sabittir.
 
 ### 5.1 D01-M05-P01 — Requirement Engineering & Clarification
 
@@ -501,11 +501,11 @@ M06 candidate start: G4 accepted feature + ayrı G5 authorized verified local co
 | AC-23 | Actual verification, insan kabulü ve delivery kararı kaydedildi. | G4 record, AC evidence, risks, G5 authorization state |
 | AC-24 | Commit yapıldıysa yalnız ayrı onaylı accepted feature changes içerir. | G5 record, staged/commit diff, original parent, final inventory; commit yoksa explicit NOT AUTHORIZED/N/A |
 
-AC-01–AC-23 zorunludur. AC-24 yalnız ayrı G5 commit yapıldıysa zorunlu; gerçek no-commit durumunda N/A. Failed/blocked core AC'ler insan tarafından PASS ilan edilemez. No delivery yetkisi M06 committed baseline'ını hazır hale getirmez.
+AC-01–AC-23 zorunludur. AC-24 ayrı G5 delivery kararına bağlıdır. G5 not authorized ve actual no-commit evidence varsa N/A; G5 authorized ancak delivery failed/blocked ise FAIL/BLOCKED. Onaysız commit FAIL. Failed/blocked core AC'ler insan tarafından PASS ilan edilemez. No delivery yetkisi M06 committed baseline'ını hazır hale getirmez.
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Source-backed reference, exact expected calculations, test evidence forms ve report template sonraki EXPECTED-OUTPUTS.md adımında hazırlanacaktır.
+Source-backed reference, exact expected calculations, test evidence forms ve report template [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) içinde yer alır.
 
 ### 7.1 Evidence matrix
 
@@ -598,4 +598,4 @@ Rewind, Git recovery ve database restore farklı mekanizmalardır. Automatic res
 
 Kaynaklar: [M04 LAB](../module-04/LAB.md), [TRAINING-STANDARDS.md](../../TRAINING-STANDARDS.md), [Claude Code Permissions](https://code.claude.com/docs/en/permissions).
 
-**Durum:** LAB tasarımı, BR/AC, test matrices, migration safeguards, approval gates ve handoff koşulları hazırdır. Actual M04 handoff, application usage permission, baseline tests, implementation, migration/downgrade, concurrency, full regression, Git commit ve M06 handoff teknik rehearsal ve insan kabulü ile doğrulanacaktır.
+**Durum:** LAB içeriği, BR/AC, test matrices, migration safeguards, approval gates, handoff koşulları ve GitHub entegrasyonu tamamlanmıştır. Actual M04 handoff, application usage permission, baseline tests, implementation, migration/downgrade, concurrency, full regression, Git commit ve M06 handoff teknik rehearsal ve insan kabulü ile doğrulanacaktır.

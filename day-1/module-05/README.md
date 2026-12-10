@@ -397,7 +397,7 @@ P01–P03 read-only'dir. Baseline quality execution insanın ayrı authorization
 
 Fixed discount, stacked promotions, coupon, tax, refund, order cancellation, authentication/authorization feature'ı, generalized pricing engine, yeni design pattern hierarchy, dependency upgrade, unrelated refactoring, production migration ve remote delivery kapsam dışıdır.
 
-24 Acceptance Criteria, exact file allowlist hazırlama prosedürü, detailed migration verification, baseline checks, test commands ve recovery/handoff koşulları LAB.md geliştirme adımında tanımlanacaktır. Bu README proposed feature design ve theoretical material'dır; feature implementation değildir.
+24 Acceptance Criteria, exact file allowlist hazırlama prosedürü, detailed migration verification, baseline checks, test commands ve recovery/handoff koşulları [LAB.md](LAB.md) içinde tanımlanmıştır. [PROMPTS.md](PROMPTS.md) structured prompts, [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) source-backed reference ve evidence forms içerir. Bu README proposed feature design ve theoretical material'dır; feature implementation değildir.
 
 ## 15. Definition of Done
 
@@ -444,4 +444,25 @@ M05, Day 1 engineering workflow'unu tamamlar. Day 2'de subagents, skills, hooks 
 
 ## Geliştirme durumu
 
-README ve proposed feature scope hazırdır. LAB, prompts, expected outputs, PowerPoint ve instructor guide sonraki adımlarda hazırlanacaktır. Discount feature, schema, tests ve application documentation değiştirilmemiştir. Actual M04 handoff, application kullanım izni, baseline tests, migration behavior, API compatibility, concurrency, quality checks ve human acceptance teknik rehearsal ile doğrulanacaktır.
+| Materyal | Kullanım |
+|---|---|
+| [LAB.md](LAB.md) | 13 BR, 30 scenario ve 24 AC |
+| [PROMPTS.md](PROMPTS.md) | 7 structured prompt; ayrı TARGETED/FULL approvals |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | Reference outputs ve actual evidence templates |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | 24 slide; editable shapes |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | 11 demo stage (10 zorunlu, 1 koşullu) |
+
+| Content verification | Durum |
+|---|---|
+| Altı materyal ve navigation | Tamamlandı |
+| BR / AC exact matrix equivalence | 13 BR / 24 AC |
+| Structured prompt fields | 7 block × 7 field |
+| Functional / migration scenario equivalence | 22 / 8 |
+| Monetary reference / derived-state calculations | 9 / 8 |
+| Instructor slide / demo coverage | 24 / 11 |
+| PowerPoint package integrity | Doğrulandı |
+| PowerPoint visual acceptance | Bekliyor |
+| Actual M04 handoff, baseline, implementation ve migration/concurrency | Bekliyor |
+| Actual quality gates, G4/G5 decisions ve M06 handoff | Bekliyor |
+
+**Content development: COMPLETE. Technical rehearsal: PENDING. M06 committed handoff: NOT VERIFIED.** Discount feature, schema, tests ve application documentation değiştirilmemiştir. Scenario definitions ve mathematical examples actual application test results değildir. Application usage permission, final baseline, safe migration/downgrade ve insan kabulü teknik rehearsal ile doğrulanır.

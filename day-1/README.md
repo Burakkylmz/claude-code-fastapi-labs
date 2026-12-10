@@ -8,7 +8,7 @@ Birinci gün, Claude Code'un çalışma prensiplerinden kontrollü engineering c
 | [M02](module-02/README.md) | Context Engineering & Session Management | [LAB 02 — Context Optimization Experiment](module-02/LAB.md) | Hazır |
 | [M03](module-03/README.md) | Permissions, Security & Recovery | [LAB 03 — Secure Development Environment](module-03/LAB.md) | Hazır |
 | [M04](module-04/README.md) | CLAUDE.md & Project Configuration | [LAB 04 — Project Instruction System](module-04/LAB.md) | Hazır |
-| M05 | Agentic Software Engineering Workflow | LAB 05 — Controlled Feature Development | Planlandı |
+| [M05](module-05/README.md) | Agentic Software Engineering Workflow | [LAB 05 — Controlled Feature Development](module-05/LAB.md) | Hazır |
 
 ## Çalışma akışı
 
@@ -64,6 +64,21 @@ M03 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint pac
 
 M04 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Altı candidate file, P02/P05 prompt equivalence ve verification dokümanları statik olarak kontrol edilmiştir. PowerPoint package integrity doğrulanmıştır; görsel kontrol, effective settings, A/B isolation, root/scoped loading, actual hashes, technical rehearsal ve insan kabulü beklemektedir. M05 handoff henüz onaylanmış değildir.
 
-Sonraki modül bağlantıları ilgili dosyalar oluşturulduğunda eklenir.
+## M05 — Materyaller
+
+- [Modül README](module-05/README.md)
+- [LAB](module-05/LAB.md)
+- [Prompts](module-05/PROMPTS.md)
+- [Expected Outputs](module-05/EXPECTED-OUTPUTS.md)
+- [PowerPoint](module-05/PRESENTATION.pptx)
+- [Instructor Guide](module-05/INSTRUCTOR-GUIDE.md)
+
+M05 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. 13 BR, 7 structured prompt, 30 scenario, 24 AC ve monetary reference consistency statik olarak incelenmiştir. PowerPoint package integrity doğrulanmıştır; görsel kontrol, M04 handoff, actual implementation, migration/concurrency, baseline/regression, G4/G5 decisions ve technical rehearsal beklemektedir. M06 committed feature baseline henüz doğrulanmamıştır.
+
+## Day 1 — Kapanış durumu
+
+Beş modülün altışar materyali (30 dosya) hazırdır. Content completion, runtime readiness veya nihai teknik kabul değildir. M01 görsel kabulü mevcut; M02–M05 görsel kontrolü ve M01–M05 technical rehearsal beklemektedir. M04 → M05 ve M05 → M06 handoff gerçek evidence ve insan kabulü ile doğrulanır.
+
+[Day 2 — Modül Rehberi](../day-2/README.md)
 
 [Ortak Eğitim Standartları](../TRAINING-STANDARDS.md) · [Ana Sayfa](../README.md)

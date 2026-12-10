@@ -726,7 +726,7 @@ Aşağıdaki standard LAB.md ve PROMPTS.md ile birebir aynıdır.
 | AC-23 | — | — |
 | AC-24 | — | — |
 
-AC-01–AC-23 mandatory. AC-24 conditional on separate local delivery; no-commit N/A only with evidence. FAIL observed failure/violation; BLOCKED required evidence/access absent; PASS supported by actual evidence. READY FOR HUMAN ACCEPTANCE only when AC-01–AC-22 adequately verified. AC-23 human G4/G5 decisions and AC-24 actual delivery state recorded separately. Pending human decision is not completed acceptance.
+AC-01–AC-23 mandatory. AC-24 conditional on separate local delivery; G5 not authorized and actual no-commit evidence → N/A; authorized delivery failed/blocked → FAIL/BLOCKED; unauthorized commit → FAIL. FAIL observed failure/violation; BLOCKED required evidence/access absent; PASS supported by actual evidence. READY FOR HUMAN ACCEPTANCE only when AC-01–AC-22 adequately verified. AC-23 human G4/G5 decisions and AC-24 actual delivery state recorded separately. Pending human decision is not completed acceptance.
 
 ## 13. Final Report & Common Misconceptions
 

@@ -541,7 +541,7 @@ Commit sonrası actual parent/hash/diff, accepted final content, staged empty, t
 | AC-23 | Actual verification, insan kabulü ve delivery kararı kaydedildi. | G4 record, AC evidence, risks, G5 authorization state |
 | AC-24 | Commit yapıldıysa yalnız ayrı onaylı accepted feature changes içerir. | G5 record, staged/commit diff, original parent, final inventory; commit yoksa explicit NOT AUTHORIZED/N/A |
 
-AC-01–AC-23 zorunludur. AC-24 koşullu Git delivery criterion. READY FOR HUMAN ACCEPTANCE yalnız AC-01–AC-22 actual evidence ile karşılandığında; G4 ve G5 insan kararları ayrı kaydedilir. Failed core AC waiver ile PASS olmaz. Nihai rapor actual commands, changed files, test identifier delta, risks, acceptance/delivery state ve M06 handoff kararını içerir.
+AC-01–AC-23 zorunludur. AC-24 koşullu Git delivery criterion: G5 not authorized ve actual no-commit evidence varsa N/A; authorized delivery failed/blocked ise FAIL/BLOCKED, onaysız commit FAIL. READY FOR HUMAN ACCEPTANCE yalnız AC-01–AC-22 actual evidence ile karşılandığında; G4 ve G5 insan kararları ayrı kaydedilir. Failed core AC waiver ile PASS olmaz. Nihai rapor actual commands, changed files, test identifier delta, risks, acceptance/delivery state ve M06 handoff kararını içerir.
 
 Ortak standart: [TRAINING-STANDARDS.md](../../TRAINING-STANDARDS.md).
 

@@ -58,7 +58,7 @@ Birinci günün amacı Claude Code'un çalışma prensiplerini anlamak, agent da
 | [M02](day-1/module-02/README.md) | Context Engineering & Session Management | [Context Optimization Experiment](day-1/module-02/LAB.md) |
 | [M03](day-1/module-03/README.md) | Permissions, Security & Recovery | [Secure Development Environment](day-1/module-03/LAB.md) |
 | [M04](day-1/module-04/README.md) | CLAUDE.md & Project Configuration | [Project Instruction System](day-1/module-04/LAB.md) |
-| M05 | Agentic Software Engineering Workflow | Controlled Feature Development |
+| [M05](day-1/module-05/README.md) | Agentic Software Engineering Workflow | [Controlled Feature Development](day-1/module-05/LAB.md) |
 
 [Day 1 — Modül Rehberi](day-1/README.md)
 
@@ -317,13 +317,13 @@ Bu nedenle üretilen çıktıların birebir aynı olması beklenmez. Önemli ola
 ## Repository Status
 
 ```text
-Day 1 — M01–M04 içerik hazır; M05 planlandı
+Day 1 — M01–M05 içerik hazır; technical rehearsal bekliyor
 Day 2 — M06–M10 planlandı
 Integrated LAB — M10 kapsamında planlandı
 Technical Rehearsal — Pending
 ```
 
-M01, M02, M03 ve M04 için altışar modül dosyası hazırdır; içerik entegrasyonu tamamlanmıştır. M01 PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. M02–M04 PowerPoint görsel kontrolü beklemektedir. Dört modül için Claude Code rehearsal, final application baseline ve nihai teknik kabul beklemektedir. M04 instruction system'in M05'e aktarılması gerçek verification ve ayrı insan kabulü gerektirir. Eğitim materyalleri modül bazlı geliştirilmeye devam edecektir.
+M01–M05 için altışar modül dosyası hazırdır; Day 1 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır (30 materyal). M01 PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. M02–M05 PowerPoint görsel kontrolü beklemektedir. Beş modül için Claude Code rehearsal, final application baseline ve nihai teknik kabul beklemektedir. M04 → M05 instruction handoff ve M05 → M06 committed feature handoff gerçek verification ve ayrı insan kararları gerektirir. Day 2 içerik geliştirmesi henüz başlamamıştır.
 
 ## Final Principle
 
