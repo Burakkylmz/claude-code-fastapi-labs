@@ -81,7 +81,7 @@ Bir tool call bu sınırları aşıyorsa onay vermeyin ve agent'ı durdurun.
 
 ## 5. Uygulama Adımları
 
-Kopyalanabilir prompt'lar `PROMPTS.md` dosyasında bir sonraki geliştirme adımında hazırlanacaktır. Bu bölüm görev sırasını ve gözlem hedeflerini tanımlar.
+Kopyalanabilir prompt'lar [PROMPTS.md](PROMPTS.md) dosyasında yer alır. Bu bölüm görev sırasını ve gözlem hedeflerini tanımlar.
 
 ### Adım 1 — Repository Discovery (D01-M01-P01)
 
@@ -167,7 +167,7 @@ P03 uygulanmadıysa AC-05 ve AC-06 N/A olarak kaydedilir. P03 uygulandığında 
 
 Beklenen çıktı oturum içinde üretilen repository investigation report'tur. Dosyaya yazılmaz. Rapor working map, architecture summary, supporting evidence, belirsizlikler ve uygulanmışsa confirmation flow'u içermelidir.
 
-Örnek rapor ve ayrıntılı evidence kontrolü daha sonra `EXPECTED-OUTPUTS.md` dosyasında hazırlanacaktır.
+Kaynak kod temelli referans bulgular, rapor şablonu ve ayrıntılı evidence kontrolü [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) dosyasında yer alır. Bunlar gerçek LAB execution sonucu değildir.
 
 Başlangıçta kullanılan Git komutlarını tekrar çalıştırın:
 

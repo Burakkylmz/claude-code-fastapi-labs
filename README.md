@@ -54,11 +54,13 @@ Birinci günün amacı Claude Code'un çalışma prensiplerini anlamak, agent da
 
 | Module | Konu | LAB |
 |---|---|---|
-| M01 | Claude Code Architecture & Agentic Harness | Repository Investigation |
+| [M01](day-1/module-01/README.md) | Claude Code Architecture & Agentic Harness | [Repository Investigation](day-1/module-01/LAB.md) |
 | M02 | Context Engineering & Session Management | Context Optimization Experiment |
 | M03 | Permissions, Security & Recovery | Secure Development Environment |
 | M04 | CLAUDE.md & Project Configuration | Project Instruction System |
 | M05 | Agentic Software Engineering Workflow | Controlled Feature Development |
+
+[Day 1 — Modül Rehberi](day-1/README.md)
 
 ### Day 1 Mental Model
 
@@ -315,13 +317,13 @@ Bu nedenle üretilen çıktıların birebir aynı olması beklenmez. Önemli ola
 ## Repository Status
 
 ```text
-Day 1 — Planned
-Day 2 — Planned
-Integrated LAB — Planned
-Technical Verification — Pending
+Day 1 — M01 içerik hazır; M02–M05 planlandı
+Day 2 — M06–M10 planlandı
+Integrated LAB — M10 kapsamında planlandı
+Technical Rehearsal — Pending
 ```
 
-Eğitim materyalleri modül bazlı ve kontrollü bir geliştirme süreciyle hazırlanacaktır.
+M01 için altı modül dosyası hazırdır. İçerik entegrasyonu tamamlanmış, PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. Claude Code rehearsal, final application baseline ve teknik kabul beklemektedir. Eğitim materyalleri modül bazlı geliştirilmeye devam edecektir.
 
 ## Final Principle
 

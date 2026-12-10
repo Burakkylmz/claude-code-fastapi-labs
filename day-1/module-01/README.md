@@ -157,7 +157,7 @@ Beklenen çıktı, dosya yolları ve ilgili symbols ile desteklenen bir investig
 
 Source code veya configuration değiştirilmez; dependency kurulmaz, test çalıştırılmaz, harici sistemlere erişilmez (Claude hizmetinin normal çalışması hariç), commit veya push yapılmaz. Yalnızca izin verilen read-only inceleme ve Git durum kontrolü gerçekleştirilir.
 
-Ayrıntılı görevler, acceptance criteria ve recovery adımları [LAB.md](LAB.md) dosyasında yer alır. Prompt'lar `PROMPTS.md`, doğrulama örnekleri `EXPECTED-OUTPUTS.md` içinde yer alacaktır.
+Ayrıntılı görevler, acceptance criteria ve recovery adımları [LAB.md](LAB.md) dosyasında yer alır. Prompt'lar [PROMPTS.md](PROMPTS.md), doğrulama örnekleri [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) içinde yer alır.
 
 ## 11. Modül özeti
 
@@ -179,6 +179,28 @@ Claude Code'un ürettiği sonucun yanında hangi bilgiyi nasıl bulduğunu ve ha
 - [Order Management API](https://github.com/Burakkylmz/order-management-api)
 - [Eğitim Standartları](../../TRAINING-STANDARDS.md)
 
+## Modül materyalleri
+
+| Dosya | Kullanım |
+|---|---|
+| [LAB.md](LAB.md) | Uygulama senaryosu, görevler ve acceptance criteria |
+| [PROMPTS.md](PROMPTS.md) | Kopyalanabilir prompt'lar |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | Kaynak temelli referans ve verification |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | Teorik anlatım |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | Eğitmen rehberi |
+
+[Day 1 — Modül Rehberi](../README.md) · [Ana Sayfa](../../README.md)
+
 ## Geliştirme durumu
 
-Bu doküman modülün tasarım ve kavramsal anlatım aşamasını tamamlar. LAB dokümanı hazırdır; prompt'lar, expected outputs, sunum ve instructor guide henüz hazırlanacak; Claude Code sürümü, başlangıç ref'i ve çalışma sonuçları rehearsal sırasında doğrulanacaktır.
+| Kontrol | Durum |
+|---|---|
+| Altı modül dosyası | Hazır |
+| İçerik entegrasyonu ve statik tutarlılık incelemesi | Tamamlandı |
+| PowerPoint package integrity | Doğrulandı |
+| PowerPoint görsel kontrolü | Eğitmen onayladı — 2026-12-10 |
+| Claude Code execution ve permission behavior | Bekliyor |
+| Final application baseline ve recovery | Bekliyor |
+| Teknik rehearsal ve nihai modül kabulü | Bekliyor |
+
+**Content development: COMPLETE. Technical rehearsal: PENDING.** Görsel kontrol eğitmenin bildirimine dayanır; Claude Code LAB execution sonucu olarak değerlendirilmez.

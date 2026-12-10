@@ -26,13 +26,13 @@ Application repository: [order-management-api](https://github.com/Burakkylmz/ord
 - [ ] Eğitim baseline'ı sabit Git ref olarak belirlendi; katılımcı çalışma kopyaları aynı ref ile eşleşiyor.
 - [ ] `EXPECTED-OUTPUTS.md` içindeki kaynak kod referansları seçilen baseline ile karşılaştırıldı.
 - [ ] Gerçek müşteri verisi, secret, kişisel ayar veya production bağlantısı içeren çalışma ortamları kullanılmıyor.
-- [ ] Sunum açılarak görsel okunabilirlik, text overflow ve diagram'lar kontrol edildi.
+- [x] Mevcut PowerPoint sunumu eğitmen tarafından görsel olarak kontrol edildi; sorun bildirilmedi (2026-12-10). Sunum değişirse kontrol tekrarlanır.
 - [ ] P01, P02 ve P03 rehearsal ile denendi; gerçek tool activity ve örnek bulgular hassas bilgilerden arındırıldı.
 - [ ] Claude Code erişimi olmayan katılımcılar için doğrulanmış demo çıktısı hazırlandı.
 
 İçerik referansı: [17ce10a](https://github.com/Burakkylmz/order-management-api/tree/17ce10a712f7e8088f87b9e52c97c6e714f33855). Bu commit teknik rehearsal ile henüz doğrulanmış eğitim baseline'ı değildir.
 
-Yukarıdaki checklist gerçek hazırlık sırasında doldurulur; tamamlanmış kontrol listesi değildir.
+İşaretlenen PowerPoint kontrolü eğitmenin bildirimine dayanır. Diğer maddeler rehearsal sırasında gerçek kanıtla tamamlanır.
 
 ### 2.2 Ekran ve çalışma alanı
 
@@ -228,4 +228,4 @@ Eğitmen, katılımcıların agent'ın nasıl bilgi topladığını, araç kulla
 
 Rehearsal kaydında seçilen application ref, Claude Code sürümü, gerçek tool activity, permission kararları, P01–P03 çıktılarından doğrulanmış örnekler, AC sonuçları, sunum görsel kontrolü, recovery doğrulaması ve kalan sorunlar yer almalıdır.
 
-**Mevcut durum:** Eğitmen rehberi ve kaynak temelli referans içerikler hazırdır. Claude Code execution, permission behavior, PowerPoint görsel kontrolü, fallback çıktıları, final baseline ve insan kabulü henüz doğrulanmamıştır. Bunlar gerçekleştirilmeden modül teknik olarak tamamlanmış sayılmaz.
+**Mevcut durum:** Eğitmen rehberi ve kaynak temelli referans içerikler hazırdır. Mevcut PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. Claude Code execution, permission behavior, fallback çıktıları, final baseline ve nihai modül kabulü henüz doğrulanmamıştır. Bunlar gerçekleştirilmeden modül teknik olarak tamamlanmış sayılmaz.

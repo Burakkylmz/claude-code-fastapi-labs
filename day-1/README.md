@@ -1,0 +1,34 @@
+# Day 1 — Claude Code Foundations and Engineering Workflow
+
+Birinci gün, Claude Code'un çalışma prensiplerinden kontrollü engineering change sürecine ilerler.
+
+| Modül | Konu | LAB | İçerik durumu |
+|---|---|---|---|
+| [M01](module-01/README.md) | Claude Code Architecture & Agentic Harness | [LAB 01 — Repository Investigation](module-01/LAB.md) | Hazır |
+| M02 | Context Engineering & Session Management | LAB 02 — Context Optimization Experiment | Planlandı |
+| M03 | Permissions, Security & Recovery | LAB 03 — Secure Development Environment | Planlandı |
+| M04 | CLAUDE.md & Project Configuration | LAB 04 — Project Instruction System | Planlandı |
+| M05 | Agentic Software Engineering Workflow | LAB 05 — Controlled Feature Development | Planlandı |
+
+## Çalışma akışı
+
+```text
+M01 → Understand the Agent
+M02 → Control its Context
+M03 → Control its Boundaries
+M04 → Define Project Instructions
+M05 → Control the Engineering Change
+```
+
+## M01 — Materyaller
+
+- [Modül README](module-01/README.md)
+- [LAB](module-01/LAB.md)
+- [Prompts](module-01/PROMPTS.md)
+- [Expected Outputs](module-01/EXPECTED-OUTPUTS.md)
+- [PowerPoint](module-01/PRESENTATION.pptx)
+- [Instructor Guide](module-01/INSTRUCTOR-GUIDE.md)
+
+M01 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. Technical rehearsal ve nihai modül kabulü beklemektedir. Sonraki modül bağlantıları ilgili dosyalar oluşturulduğunda eklenir.
+
+[Ortak Eğitim Standartları](../TRAINING-STANDARDS.md) · [Ana Sayfa](../README.md)
