@@ -1,0 +1,27 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Office temporary files
+~$*
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Machine-specific Claude Code settings
+.claude/settings.local.json
+
+# Python caches (for optional training scripts)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
