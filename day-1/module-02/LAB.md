@@ -92,7 +92,7 @@ Plan Mode tek başına güvenlik garantisi değildir. Scope dışı tool call ö
 
 ## 5. Uygulama Adımları
 
-Kopyalanabilir dört prompt, sonraki geliştirme adımında PROMPTS.md dosyasında hazırlanacaktır. Slash command'ları Claude Code'a ayrı komut olarak katılımcı girer; bunlar agent'a terminalde çalıştırması için verilmez.
+Kopyalanabilir dört prompt [PROMPTS.md](PROMPTS.md) dosyasında yer alır. Slash command'ları Claude Code'a ayrı komut olarak katılımcı girer; bunlar agent'a terminalde çalıştırması için verilmez.
 
 ### 5.1 Ortak output contract
 
@@ -209,7 +209,7 @@ P01–P04, compaction ve session recovery temel öğrenme hedefleridir. Eğitmen
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Kaynak temelli referans bulgular ve örnek değerlendirme kayıtları bir sonraki ilgili geliştirme adımında EXPECTED-OUTPUTS.md dosyasında hazırlanacaktır.
+Kaynak temelli referans bulgular ve örnek değerlendirme kayıtları [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) dosyasında yer alır. Sayısal örnekler temsili eğitim verisidir; gerçek Claude Code ölçümü değildir.
 
 ### 7.1 Context measurement
 

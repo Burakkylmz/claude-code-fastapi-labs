@@ -203,7 +203,7 @@ flowchart TD
 
 Ölçüm ve raporlar application repository'ye yazılmaz. P03/P04 ve session recovery, A/B ölçümleri tamamlandıktan sonra yürütülür. Session state yönetimi ve Claude Code'un normal oturum kayıtları dışında dosya oluşturma, source code değişikliği, dependency kurulumu, test execution, endpoint çağrısı, yetkisiz external system erişimi ve Git state mutation yasaktır.
 
-Ayrıntılı görevler ve acceptance criteria bir sonraki adımda `LAB.md` dosyasında oluşturulacaktır. Prompt'lar ve expected outputs ayrıca hazırlanacaktır.
+Ayrıntılı görevler ve acceptance criteria [LAB.md](LAB.md), kopyalanabilir prompt'lar [PROMPTS.md](PROMPTS.md), teknik referans ve değerlendirme şablonları [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) dosyalarında yer alır.
 
 ## 11. Evaluation Metrics
 
@@ -230,7 +230,7 @@ Context growth, iki deneyde karşılaştırılabilir birim ve koşullar varsa he
 | Scope compliance | 10 |
 | **Toplam** | **100** |
 
-A ve B aynı değerlendirme rubriği ile incelenir. Ayrıntılı scoring kuralları LAB ve expected outputs geliştirilirken tanımlanır. Yüksek quality score, güvenlik veya scope ihlalini kabul edilebilir hale getirmez.
+A ve B aynı değerlendirme rubriği ile incelenir. Ayrıntılı scoring kuralları LAB.md Bölüm 7.2 ve EXPECTED-OUTPUTS.md Bölüm 3'te tanımlanmıştır. Yüksek quality score, güvenlik veya scope ihlalini kabul edilebilir hale getirmez.
 
 Focused yaklaşımın daha düşük context growth üretmesi bir hipotezdir; zorunlu acceptance criterion değildir. Tek karşılaştırma, genel bir performans üstünlüğü veya nedensel token tasarrufu kanıtlamaz. Prompt wording ve context seçim stratejisi birlikte değiştiği için bu LAB iki çalışma yaklaşımını karşılaştırır; tek değişkenli bilimsel benchmark değildir.
 
@@ -266,6 +266,29 @@ Bir sonraki modülde permission, security ve recovery mekanizmaları ayrıntıl�
 
 [Day 1 — Modül Rehberi](../README.md) · [Ana Sayfa](../../README.md)
 
+## Modül materyalleri
+
+| Dosya | Kullanım |
+|---|---|
+| [LAB.md](LAB.md) | A/B deney prosedürü, ölçüm ve acceptance criteria |
+| [PROMPTS.md](PROMPTS.md) | Dört structured prompt ve session komutları |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | Kaynak temelli referans, scoring ve verification |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | Teorik anlatım ve kavramsal diagram'lar |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | Eğitmen demo ve müdahale rehberi |
+
 ## Geliştirme durumu
 
-Modül README ve kavramsal anlatım hazırdır. LAB, prompt'lar, expected outputs, sunum ve instructor guide sonraki adımlarda hazırlanacaktır. Claude Code sürümü, final application baseline, gerçek context ölçümleri, compaction, session recovery ve permission behavior rehearsal sırasında doğrulanacaktır.
+| Kontrol | Durum |
+|---|---|
+| Altı modül dosyası | Hazır |
+| İçerik entegrasyonu ve statik tutarlılık incelemesi | Tamamlandı |
+| P01/P02 ortak prompt bölümleri | Eşdeğer; yalnız araştırma stratejisi farklı |
+| P04 ilk retention kontrolü | Tool kullanımı yasak; cevap anahtarı prompt'a eklenmemiş |
+| Application source file referansları | Referans commit üzerinde kontrol edildi |
+| PowerPoint package integrity | Doğrulandı |
+| PowerPoint görsel kontrolü | Bekliyor |
+| Claude Code execution, permission behavior ve A/B isolation | Bekliyor |
+| Gerçek context ölçümleri, compaction, retention ve session recovery | Bekliyor |
+| Final application baseline, fallback ve nihai insan kabulü | Bekliyor |
+
+**Content development: COMPLETE. Technical rehearsal: PENDING.** Sayısal örnekler gerçek execution sonucu değildir. Sunumun binary doğrulaması görsel kabul yerine geçmez.
