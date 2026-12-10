@@ -192,7 +192,7 @@ Server stdout protocol only; sanitized stderr lifecycle/handler markers captured
 
 ## 5. Uygulama Adımları
 
-Seven stages, twelve structured blocks (Step 04). P05-A–F same experiment stage. Human commands and model prompts separate.
+Seven stages, twelve structured blocks in [PROMPTS.md](PROMPTS.md). P05-A–F same experiment stage. Human commands and model prompts separate.
 
 ### 5.1 P01 — Baseline Investigation (D02-M09-P01)
 
@@ -726,7 +726,7 @@ PASS sufficient actual evidence; FAIL observed violation; BLOCKED missing prereq
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Step 05 EXPECTED-OUTPUTS.md will contain reference output and blank actual registers. Minimum evidence contract:
+[EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) contains reference output and blank actual registers. Minimum evidence contract:
 
 | Record | Actual evidence |
 |---|---|
@@ -828,4 +828,4 @@ Accepted M08 baseline + fourteen preserved files + three retained MCP files + ac
 
 Kaynaklar: [M09 README](README.md), [M08 LAB](../module-08/LAB.md), [Eğitim Standartları](../../TRAINING-STANDARDS.md), [MCP Specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28), [Claude Code MCP](https://code.claude.com/docs/en/mcp), [CLI reference](https://code.claude.com/docs/en/cli-reference), [Permissions](https://code.claude.com/docs/en/permissions), [SDK 2.3.0](https://pypi.org/project/mcp/2.3.0/), [SDK tools](https://py.sdk.modelcontextprotocol.io/servers/tools/), [SDK server API](https://py.sdk.modelcontextprotocol.io/api/mcp/server/mcpserver/server/), [SDK client](https://py.sdk.modelcontextprotocol.io/client/), [stdio transport](https://py.sdk.modelcontextprotocol.io/client/transports/), [run](https://py.sdk.modelcontextprotocol.io/run/). Official API/CLI reference reviewed 2026-12-10; exact installed release behavior requires technical rehearsal.
 
-**Durum:** Three exact candidate contents, candidate SDK pin and external lock strategy, ten standalone cases, six live experiment definitions, seven stages, twelve prompt IDs, 28 AC and M10 handoff prepared. Actual lock/environment provisioning, Python syntax/API/standalone execution, installed Claude protocol/permissions, process isolation and observation, M08 accepted handoff, usage approval, E1–E6, deactivation, G4 and technical rehearsal PENDING. No application files created/modified/executed, no SDK installed or MCP Server started in this documentation stage.
+**Durum:** Content development CLOSED; [Instructor Guide](INSTRUCTOR-GUIDE.md) and [Presentation](PRESENTATION.pptx) available. Three exact candidate contents, candidate SDK pin and external lock strategy, ten standalone cases, six live experiment definitions, seven stages, twelve prompt IDs, 28 AC and M10 handoff prepared. Actual lock/environment provisioning, Python syntax/API/standalone execution, installed Claude protocol/permissions, process isolation and observation, M08 accepted handoff, usage approval, E1–E6, deactivation, G4 and technical rehearsal PENDING. No application files created/modified/executed, no SDK installed or MCP Server started in this documentation stage.

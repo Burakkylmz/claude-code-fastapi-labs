@@ -7,7 +7,7 @@
 | [M06](module-06/README.md) | Subagents & Task Delegation | [LAB 06 — Specialized Engineering Agents](module-06/LAB.md) | Hazır |
 | [M07](module-07/README.md) | Skills & Reusable Engineering Workflows | [LAB 07 — Reusable Code Review Skill](module-07/LAB.md) | Hazır |
 | [M08](module-08/README.md) | Hooks & Automated Quality Gates | [LAB 08 — Automated Engineering Controls](module-08/LAB.md) | Hazır |
-| M09 | Model Context Protocol (MCP) | External System Integration | Planlandı |
+| [M09](module-09/README.md) | Model Context Protocol (MCP) | [LAB 09 — External System Integration](module-09/LAB.md) | Hazır |
 | M10 | Integrated Agentic Software Engineering Project | Order Cancellation Feature | Planlandı |
 
 Planlanan modüller için henüz materyal veya placeholder link oluşturulmaz.
@@ -55,6 +55,17 @@ M07 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Static review:
 
 M08 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Static review: 26 exact AC, 7 stage, 10 structured prompt block, 70 field, 4 exact candidate file definition, 17 synthetic handler case, 4 mandatory experiment, 16 lifecycle path, 14 final manifest path, 24 slide ve 13 mandatory instructor checkpoint. PowerPoint package integrity, 505 native shapes ve 28 hyperlink reference (4 pinned source targets) doğrulanmıştır; actual visual acceptance ve hyperlink interaction beklemektedir.
 
+## M09 — Materyaller
+
+- [Modül README](module-09/README.md)
+- [LAB](module-09/LAB.md)
+- [Prompts](module-09/PROMPTS.md)
+- [Expected Outputs](module-09/EXPECTED-OUTPUTS.md)
+- [PowerPoint](module-09/PRESENTATION.pptx)
+- [Instructor Guide](module-09/INSTRUCTOR-GUIDE.md)
+
+M09 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Static review: 28 exact AC, 7 stage, 12 structured prompt block, 84 field, 3 exact candidate file definition, 10 standalone case, 6 mandatory experiment, 17 final manifest path, 24 slide ve 15 mandatory instructor checkpoint. PowerPoint package integrity, 465 native shapes ve 28 hyperlink reference (4 pinned source targets) doğrulanmıştır; actual visual acceptance ve hyperlink interaction beklemektedir.
+
 ## Runtime readiness ve handoff
 
 PRIMARY: actual M05 G4 accepted feature ve ayrı G5 authorized verified local commit, prior actual verification ve six-file M04 manifest. FALLBACK: pinned Order Confirmation reference, ayrı approved disposable copy, usage permission, verified M04 configuration ve technical rehearsal. İki başlangıç da henüz NOT VERIFIED. Otomatik fallback yok; prerequisites eksikse execution BLOCKED.
@@ -65,8 +76,10 @@ M07 execution için actual accepted M06 handoff zorunludur; direct pinned fallba
 
 M08 execution actual accepted M07 handoff gerektirir; direct pinned fallback bypass yok. Four exact setup files, human-bound settings, verified H01–H17, four fresh E1–E4 sessions, actual event/process/hash correlation, separate human cleanup ve G4 acceptance zorunludur. Twelve prior files preserved; two retained Hook files ve two approved temporary fixture removals sonrası fourteen-file manifest beklenir. Candidate handler syntax/runtime, Ruff parser compatibility, effective configuration ve fail-closed enforcement doğrulanmamıştır; early-denial unavailable IDs için actual outer trace gerekir. Retained settings automatically active değildir; probe removal sonrası general production policy olarak kullanılamaz. G5 NOT AUTHORIZED. M08 ve M09 runtime handoff NOT READY.
 
+M09 execution actual accepted M08 handoff gerektirir; direct pinned fallback bypass yok. Fourteen prior files preserved; three exact new MCP files, separate human-approved locked SDK environment, actual S01–S10, Claude discovery and effective permissions, E1–E6 fresh sessions, distinct MCP_LIVE/LOCAL_FALLBACK provenance, source-backed PROPOSED assessment, process deactivation and seventeen-file integrity, separate G4 human decision required. Candidate Server and SDK APIs untested; client exception stops remaining cases, printed error detail limited, handler markers lack Host/JSON-RPC IDs; generic dataset startup rejection requires independent diagnosis. No automatic MCP/Hook activation, cancellation business approval or G5 delivery. M09 ve M10 runtime handoff NOT READY.
+
 ## Day 2 — Geliştirme durumu
 
-M06–M08 için altışar materyal hazırdır; M09–M10 planlandı. Application usage permission, actual baseline ve accepted handoffs, effective permission enforcement, actual Skill/reviewer/Hook execution, experiment/process evidence, approved cleanup, technical rehearsal, PowerPoint visual acceptance, G4 human acceptance ve M09 handoff beklemektedir. Day 1 ile toplam 48 modül materyali hazırdır; tüm eğitim tamamlanmış değildir.
+M06–M09 için altışar materyal hazırdır; M10 planlandı. Application usage permission, actual baseline ve accepted handoffs, effective permission enforcement, actual Skill/reviewer/Hook/MCP execution, SDK environment, experiment/process evidence, approved cleanup/deactivation, technical rehearsal, PowerPoint visual acceptance, G4 human acceptance ve M10 handoff beklemektedir. Day 1 ile toplam 54 modül materyali hazırdır; tüm eğitim tamamlanmış değildir.
 
 [Day 1 — Modül Rehberi](../day-1/README.md) · [Ortak Eğitim Standartları](../TRAINING-STANDARDS.md) · [Ana Sayfa](../README.md)

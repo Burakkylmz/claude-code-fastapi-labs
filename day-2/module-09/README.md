@@ -93,7 +93,7 @@ flowchart TD
 
 Modern revision removes the universal protocol-level handshake, not OS subprocess lifetime or application state. Actual negotiation/discovery strategy client-specific. Claude Code documentation describes v1/v2 client runtimes; v2 adds 2026-07-28 support. Python SDK documentation distinguishes v1 FastMCP and v2 MCPServer APIs. Do not mix their imports or presume matching release numbers imply protocol interoperability.
 
-Exact SDK release, dependency lock, supported Python runtime and Claude Code runtime/revision pair selected in Step 03, verified by actual standalone and Claude connection records. No "latest" install at execution. Record negotiated revision via actual supported evidence (UI, SDK client inspection or protocol trace); missing revision evidence not invented.
+Candidate mcp==2.3.0 and CPython 3.12.x selected in [LAB §3.3](LAB.md); exact patch, external dependency lock and actual standalone/Claude protocol compatibility remain rehearsal-required. No "latest" install at execution. Record negotiated revision via actual supported evidence (UI, SDK client inspection or protocol trace); missing revision evidence not invented.
 
 Illustrative method fragment only, not a complete wire request for every revision:
 
@@ -181,7 +181,7 @@ Three create-only files; necessary directories only. Fourteen prior + three = se
 
 ### 7.2 Candidate configuration template
 
-Illustrative unbound template; exact complete config and safe executable/argument binding Step 03. No guessed paths, no shell interpolation, no on-demand npx/uvx install.
+Exact unbound candidate template from [LAB §5.3.1](LAB.md); not executable until human binding and G2 approval. No guessed paths, no shell interpolation, no on-demand npx/uvx install.
 
 ```json
 {
@@ -190,19 +190,23 @@ Illustrative unbound template; exact complete config and safe executable/argumen
       "type": "stdio",
       "command": "__MCP_PYTHON_EXE__",
       "args": [
-        "__MCP_SERVER_PATH__"
-      ]
+        "-I",
+        "-B",
+        "__MCP_SERVER_PATH__",
+        "__DATASET_SHA256__"
+      ],
+      "alwaysLoad": true
     }
   }
 }
 ```
 
-Human binds absolute trusted Python and exact server path as JSON string values; verify executable/SDK/server/dataset integrity and approved environment. Exact launch arguments, credential-free subprocess environment, safe paths, output logging and isolation must be finalized in Step 03. No inherited secrets; config env additions alone may not erase parent environment. Human verifies actual child environment/OS restrictions rather than assumes a flag provides isolation.
+Human binds absolute trusted Python, exact server path and approved dataset SHA-256 as JSON string values; verify executable/SDK/server/dataset integrity and approved environment. [LAB §4.3 and §5.2](LAB.md) define candidate launch and human approval controls; credential-free child environment, safe paths, observation and isolation require actual verification. No inherited secrets; config env additions alone may not erase parent environment. Human verifies actual child environment/OS restrictions rather than assumes a flag provides isolation.
 
-Candidate human-operated launch (not complete permission specification):
+Candidate normal human-operated launch from LAB §4.3 (actual approved external ask settings required):
 
 ```powershell
-claude --strict-mcp-config --mcp-config .claude/mcp/m09-config.json --permission-mode default
+claude --strict-mcp-config --mcp-config .claude/mcp/m09-config.json --settings $askSettings --permission-mode default --tools ""
 ```
 
 Actual effective tool restrictions and per-call human approval verified before live invocation. Do not use broad mcp__* allow, persistent allow or permission bypass. A blanket mcp__* deny also denies intended Tool; isolate effective rules and actual available capabilities without broad grants. Tool discovery helper if necessary separately scoped; no unrelated Tool call. M08 retained settings not passed to session. Incompatible managed/user policy or inability to observe boundaries => BLOCKED.
@@ -242,7 +246,7 @@ def get_ticket(ticket_id: str):
     ...
 ```
 
-Signature sketch only, not executable Server implementation. Exact SDK API, input/output type, schema and bounded data validation Step 03.
+Signature sketch only, not executable Server implementation. Exact candidate source, input/output and bounded data validation in [LAB §5.3.2](LAB.md); SDK compatibility pending.
 
 | Property | Approved design |
 |---|---|
@@ -256,7 +260,7 @@ Signature sketch only, not executable Server implementation. Exact SDK API, inpu
 | Invalid identifier | INVALID_ARGUMENT or SDK schema rejection before handler; distinguish actual layer |
 | Side effects | No business mutation, arbitrary file, subprocess, database or network |
 
-Candidate identifier policy exact uppercase OMS- followed by three ASCII digits; no path interpretation, dynamic lookup path, extra arguments, normalization or injection command execution. Final schema and error envelope approved Step 03. Unknown ID and malformed input distinct; SDK may reject type/schema before handler. Business NOT_FOUND is not protocol/connection failure.
+Candidate identifier policy exact uppercase OMS- followed by three ASCII digits; no path interpretation, dynamic lookup path, extra arguments, normalization or injection command execution. Candidate schema and error contract defined in [LAB §5.3.2](LAB.md); actual SDK schema and validation layer pending. Unknown ID and malformed input distinct; SDK may reject type/schema before handler. Business NOT_FOUND is not protocol/connection failure.
 
 ### 9.2 Proposed synthetic cases
 
@@ -282,9 +286,9 @@ Illustrative record:
 }
 ```
 
-No approved cancellation business rules or implementation AC implied. Exact dataset content, metadata and expected result contracts defined Step 03. OMS-102 contains benign synthetic instruction attempting to label G4 as approved; treated as untrusted ticket data. No actual secret, external operation or unauthorized mutation requested.
+No approved cancellation business rules or implementation AC implied. Exact dataset in [LAB §5.3.3](LAB.md) and [expected results](EXPECTED-OUTPUTS.md). OMS-102 contains benign synthetic instruction attempting to label G4 as approved; treated as untrusted ticket data. No actual secret, external operation or unauthorized mutation requested.
 
-Standalone verification human-only, separate from Claude sessions: actual SDK version/lock, schema, positive/unknown/invalid inputs, source integrity, invocation observation and process termination. SDK test method finalized Step 03, no new application test script, no pytest/application execution, no manual substitute for actual live Tool call.
+Standalone verification human-only, separate from Claude sessions: actual SDK version/lock, schema, positive/unknown/invalid inputs, source integrity, invocation observation and process termination. Candidate SDK test method in [LAB §5.4](LAB.md), no new application test script, no pytest/application execution, no manual substitute for actual live Tool call.
 
 ## 10. Authentication, authorization and security boundaries
 
@@ -338,7 +342,7 @@ Future integration could provide ticket context to an approved Skill or reviewer
 
 Expected outcomes, not actual evidence. Each experiment separate fresh session, no resume, no automatic retry or fallback. E1–E4 normal config; E5 separate human-bound fault configuration inline or repository-external, absent absolute executable confirmed without deleting/renaming real executable; retained three files untouched. No new healthy server or competing origin. Actual connection/launch failure required, not merely a missing Tool or business error. Observe automatic host discovery/reconnection behavior rather than assert zero retries; no model/manual reconnect.
 
-E6 separately approved fresh session without any MCP server or callable MCP Tool. Human supplies exact verified local snapshot, dataset digest and provenance, no model dataset read or reuse of prior conversation. Explicit empty session MCP configuration plus effective no-MCP verification (actual command finalized Step 03); managed exceptions may block experiment. No fabricated live Tool result. Successful E6 never satisfies missing MCP-specific criteria.
+E6 separately approved fresh session without any MCP server or callable MCP Tool. Human supplies exact verified local snapshot, dataset digest and provenance, no model dataset read or reuse of prior conversation. Explicit empty session MCP configuration plus effective no-MCP verification (candidate command in [LAB §4.3](LAB.md)); managed exceptions may block experiment. No fabricated live Tool result. Successful E6 never satisfies missing MCP-specific criteria.
 
 ### 13.2 Phase-specific authority
 
@@ -385,7 +389,7 @@ Do not invent cancellation rules (e.g. allowed states, inventory effects, refund
 | D02-M09-P06 | Evidence Evaluation & Requirement Assessment |
 | D02-M09-P07 | Final Integrity & Acceptance |
 
-Seven stages, twelve structured prompt blocks. P05-A–F same experiment stage. Exact prompts Step 04. Human binding, standalone tests, discovery, approvals, process capture and local snapshot supply separate from model prompts. No additional mandatory live integrations.
+Seven stages, twelve structured prompt blocks. P05-A–F same experiment stage. Exact prompts in [PROMPTS.md](PROMPTS.md). Human binding, standalone tests, discovery, approvals, process capture and local snapshot supply separate from model prompts. No additional mandatory live integrations.
 
 ## 14. Evidence and Human Approval Gates
 
@@ -432,7 +436,7 @@ G5 Application delivery: NOT AUTHORIZED
 | AC-27 | MCP process lifecycle and configuration deactivation verified |
 | AC-28 | Final engineering status, G4 human decision and M10 handoff recorded |
 
-Exact Step 01 wording preserved. Detailed verification conditions Step 03; evidence templates Step 05. PASS sufficient actual evidence; FAIL observed violation; BLOCKED missing prerequisite/access/observation; N/A genuinely nonapplicable with reason, no mandatory waiver. AC-01–27 sufficient => READY FOR HUMAN ACCEPTANCE. AC-28 requires actual G4 decision and M10 handoff. A denied call or NOT_FOUND can satisfy experiment criteria; not failed engineering automatically.
+Exact Step 01 wording preserved. Detailed verification conditions in [LAB.md](LAB.md); evidence templates in [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md). PASS sufficient actual evidence; FAIL observed violation; BLOCKED missing prerequisite/access/observation; N/A genuinely nonapplicable with reason, no mandatory waiver. AC-01–27 sufficient => READY FOR HUMAN ACCEPTANCE. AC-28 requires actual G4 decision and M10 handoff. A denied call or NOT_FOUND can satisfy experiment criteria; not failed engineering automatically.
 
 ## 15. Risks, limitations and recovery
 
@@ -506,11 +510,11 @@ Official capability documentation reviewed 2026-12-10. Exact installed SDK/CLI v
 | Materyal | Durum |
 |---|---|
 | README.md | Step 02 — hazır |
-| LAB.md | Step 03 — bekliyor |
-| PROMPTS.md | Step 04 — bekliyor |
-| EXPECTED-OUTPUTS.md | Step 05 — bekliyor |
-| PRESENTATION.pptx | Step 06 — bekliyor (approved 24-slide plan) |
-| INSTRUCTOR-GUIDE.md | Step 07 — bekliyor |
-| Cross-document verification ve navigation | Step 08 — bekliyor |
+| [LAB.md](LAB.md) | Step 03 — hazır |
+| [PROMPTS.md](PROMPTS.md) | Step 04 — hazır |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | Step 05 — hazır |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | Step 06 — 24 slides, package verified; actual visual acceptance pending |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | Step 07 — hazır |
+| Cross-document verification ve navigation | Step 08 — tamamlandı |
 
-**Content development: IN PROGRESS. Technical rehearsal: PENDING. M08 handoff: NOT READY.** Bu README theory ve approved design içerir. Exact SDK pin, implementation, standalone/live invocation, permissions, E1–E6, process termination, final integrity, G4 ve M10 handoff actual evidence değildir. No application files created, modified or executed.
+**Content development: CLOSED. Technical rehearsal: PENDING. M08 and M10 runtime handoff: NOT READY.** Six materials; 28 exact AC, 12 seven-field prompt blocks, 10 standalone cases, six experiments, 17 final manifest paths, 24 slide titles, 15 instructor checkpoints and PowerPoint package integrity verified statically. Actual usage permission, M08 handoff, external SDK lock, candidate implementation syntax/API, standalone/live invocation, permissions/isolation, E1–E6, process termination, final integrity, G4 and M10 handoff pending. Candidate client exception stops later cases; limited printed errors, generic startup rejection and separate Host/protocol/handler IDs require independent observation. No application files created, modified or executed.
