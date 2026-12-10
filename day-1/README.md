@@ -79,6 +79,6 @@ M05 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. 13 BR, 7 struc
 
 Beş modülün altışar materyali (30 dosya) hazırdır. Content completion, runtime readiness veya nihai teknik kabul değildir. M01 görsel kabulü mevcut; M02–M05 görsel kontrolü ve M01–M05 technical rehearsal beklemektedir. M04 → M05 ve M05 → M06 handoff gerçek evidence ve insan kabulü ile doğrulanır.
 
-[Day 2 — Modül Rehberi](../day-2/README.md)
+Day 2 — Modül rehberi, ilgili içerik geliştirme adımında eklenecektir.
 
 [Ortak Eğitim Standartları](../TRAINING-STANDARDS.md) · [Ana Sayfa](../README.md)
