@@ -143,7 +143,7 @@ For Run A only architecture-reviewer eligible; Run B only test-reviewer. Officia
 
 ## 5. Uygulama Adımları
 
-Seven stages, eight copyable prompt blocks to be prepared in Step 04. P05-A/B independent mandatory runs. Four experiments: N1 ordinary request, N2 invalid argument, Run A, Run B. Human sends actual slash commands directly, not as instructions for model to type them.
+Seven stages, eight copyable prompt blocks in [PROMPTS.md](PROMPTS.md). P05-A/B independent mandatory runs. Four experiments: N1 ordinary request, N2 invalid argument, Run A, Run B. Human sends actual slash commands directly, not as instructions for model to type them.
 
 ### 5.1 P01 — Baseline Investigation (D02-M07-P01)
 
@@ -414,7 +414,7 @@ PASS actual sufficient evidence; FAIL observed incorrect behavior; BLOCKED requi
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Step 05 EXPECTED-OUTPUTS.md will provide source-backed references, illustrative examples and actual evidence registers. This LAB includes minimum required record contract; no fabricated result.
+[EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) provides source-backed references, illustrative examples and actual evidence registers. This LAB includes minimum required record contract; no fabricated result.
 
 ### 7.1 Evidence register
 

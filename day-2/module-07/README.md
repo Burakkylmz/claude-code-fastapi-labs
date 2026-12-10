@@ -180,7 +180,7 @@ argument-hint: "[architecture|security|test|full]"
 ---
 ```
 
-Bu örnek approved candidate metadata'dır; complete Skill body ve reference contents Step 03 LAB documentation'da tanımlanacaktır.
+Bu örnek approved candidate metadata'dır; complete Skill body ve reference contents [LAB §5.3](LAB.md) ve [PROMPTS P03](PROMPTS.md) içinde birebir tanımlanmıştır.
 
 | Field | Meaning |
 |---|---|
@@ -201,7 +201,7 @@ Complete body aşağıdaki responsibility'leri taşımalıdır:
 - Independent task message, actual invocation result, source verification ve structured output.
 - No automatic correction, no tests, no shell, no Git delivery; explicit stop condition.
 
-Bu tasarım tam implementation veya copy-ready SKILL.md body değildir. Body ve resource content Step 03'te exact biçimde hazırlanır.
+Bu bölüm theoretical design overview'dur; exact copy-ready body ve resource content [LAB §5.3](LAB.md) içindedir. Actual application Skill creation henüz doğrulanmamıştır.
 
 ## 7. Skill discovery ve configuration scope
 
@@ -407,7 +407,7 @@ G5 Application Git delivery: NOT AUTHORIZED
 | D02-M07-P06 | Skill Evaluation |
 | D02-M07-P07 | Final Integrity & Acceptance |
 
-Seven stages, eight structured prompt blocks. P05-A/B aynı execution stage'ine aittir. P04 actual controlled negative experiments için version-verified human invocation method kullanır. Separate approvals ve fresh session boundaries korunur. Exact prompts Step 04'te oluşturulur.
+Seven stages, eight structured prompt blocks. P05-A/B aynı execution stage'ine aittir. P04 actual controlled negative experiments için version-verified human invocation method kullanır. Separate approvals ve fresh session boundaries korunur. Exact prompts ve separate human inputs [PROMPTS.md](PROMPTS.md) içindedir.
 
 ### 13.2 Approved design Acceptance Criteria outline
 
@@ -438,7 +438,7 @@ Seven stages, eight structured prompt blocks. P05-A/B aynı execution stage'ine 
 | AC-23 | Final tracked-file integrity and twelve-file configuration manifest verified |
 | AC-24 | Final engineering status, G4 human decision and M08 handoff recorded |
 
-AC wording Step 01 approved design'dan korunmuştur. Exact verification conditions/stage evidence Step 03'te tanımlanır. Optional security/full run mandatory criterion değildir. PASS, FAIL, BLOCKED, N/A actual evidence'a dayanır. Mandatory AC'yi N/A ile atlama.
+AC wording Step 01 approved design'dan korunmuştur. Exact verification conditions/stage evidence [LAB §6](LAB.md) ve [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) içinde tanımlanmıştır. Optional security/full run mandatory criterion değildir. PASS, FAIL, BLOCKED, N/A actual evidence'a dayanır. Mandatory AC'yi N/A ile atlama.
 
 ## 14. Risks, limitations ve recovery
 
@@ -514,14 +514,27 @@ Official capability descriptions 2026-12-10 tarihinde incelenmiştir. Installed 
 
 ## Geliştirme durumu
 
-| Materyal | Durum |
+| Materyal | Kullanım |
 |---|---|
-| README.md | Step 02 — hazır |
-| LAB.md | Step 03 — bekliyor |
-| PROMPTS.md | Step 04 — bekliyor |
-| EXPECTED-OUTPUTS.md | Step 05 — bekliyor |
-| PRESENTATION.pptx | Step 06 — bekliyor (approved 24-slide plan) |
-| INSTRUCTOR-GUIDE.md | Step 07 — bekliyor |
-| Cross-document verification ve navigation | Step 08 — bekliyor |
+| [LAB.md](LAB.md) | Three exact candidate Skill files, seven stages, four mandatory experiments, 24 AC |
+| [PROMPTS.md](PROMPTS.md) | Eight seven-field structured blocks; four separate human inputs |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | 13 BR, 5 FB, 11 reference scenarios, illustrative reports ve actual evidence templates |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | 24 slide, 511 native shapes, 28 pinned source hyperlinks |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | 24 slide mapping; 11 mandatory ve 2 optional instructor demos |
 
-**Content development: IN PROGRESS. Technical rehearsal: PENDING. M06 handoff: NOT READY.** Bu README approved design ve theory içerir. Actual Skill file creation, discovery, invocation, resource reads, reviewer results, human acceptance veya M08 readiness kanıtı değildir.
+| Content verification | Durum |
+|---|---|
+| Altı modül materyali ve navigation | Tamamlandı |
+| BR / FB / reference scenario equivalence | 13 / 5 / 11 |
+| Exact AC matrix ve prompt traceability | 24 / 24 |
+| Structured prompt fields | 8 block × 7 field |
+| Exact Skill file contents / human inputs | 3 / 4 |
+| Twelve-file manifest path consistency | 12 / 12 |
+| Instructor slide / demo coverage | 24 / 13 |
+| PowerPoint package integrity | Doğrulandı; 57 ZIP entries, 24 slide, 511 native shapes, 28 links to 4 pinned sources |
+| PowerPoint rendering ve actual hyperlink interaction | Bekliyor |
+| Application usage permission ve actual accepted M06 handoff | Bekliyor |
+| Effective Skill/reviewer capabilities, N1/N2 ve A/B evidence | Bekliyor |
+| Technical rehearsal, G4 human decision ve M08 handoff | Bekliyor |
+
+**Content development: COMPLETE. GitHub integration: COMPLETE. Technical rehearsal: PENDING. Visual acceptance: PENDING. M06 handoff: NOT READY. M08 handoff: NOT READY.** Bu kapanış training repository materyallerine aittir. Actual application Skill creation, invocation, resource reads, reviewer execution, test results veya human acceptance kanıtı değildir. Application source/configuration değiştirilmemiştir. G5 NOT AUTHORIZED.
