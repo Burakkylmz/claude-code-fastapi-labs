@@ -139,7 +139,7 @@ Third command normal E1–E3 candidate; E4 separate settings only, see §5.5.4. 
 
 ## 5. Uygulama Adımları
 
-Seven stages, ten structured blocks (Step 04). P05-A–D four experiments under same stage. Human process capture and commands separate from model prompts.
+Seven stages, ten structured blocks in [PROMPTS.md](PROMPTS.md). P05-A–D four experiments under same stage. Human process capture and commands separate from model prompts.
 
 ### 5.1 P01 — Baseline Investigation (D02-M08-P01)
 
@@ -735,7 +735,7 @@ PASS sufficient actual evidence; FAIL observed violation; BLOCKED missing prereq
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Step 05 EXPECTED-OUTPUTS.md will contain reference outputs, illustrative cases and actual evidence registers. Minimum record contract:
+[EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) contains reference outputs, illustrative cases and actual evidence registers. Minimum record contract:
 
 | Record | Actual fields |
 |---|---|

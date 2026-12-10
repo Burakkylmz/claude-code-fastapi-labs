@@ -132,7 +132,7 @@ ILLUSTRATIVE schema fragment; placeholders actual record değildir. PostToolUse 
 | 2 + stderr | Blocks proposed operation | Feedback after tool already ran; no rollback |
 | Other failure / timeout | Failure policy determines result | Quality check error; prior write remains |
 
-Structured JSON response can express event-specific decisions; exact schema documented. PreToolUse permissionDecision deny with valid JSON/exit 0 is alternative to exit-code denial. permissionDecision allow can alter normal permission flow and is excluded. M08 protection branch uses exit 0 without authorization decision for accepted path, exit 2 with sanitized reason for deny. Post branch uses actual child results and explicit quality status; lint failure vs handler/process error distinct. Exit 0 is handler success, not automatically quality PASS. When using JSON, stdout contains one valid object; no mixed log text. Complete implementation contract Step 03'te hazırlanır.
+Structured JSON response can express event-specific decisions; exact schema documented. PreToolUse permissionDecision deny with valid JSON/exit 0 is alternative to exit-code denial. permissionDecision allow can alter normal permission flow and is excluded. M08 protection branch uses exit 0 without authorization decision for accepted path, exit 2 with sanitized reason for deny. Post branch uses actual child results and explicit quality status; lint failure vs handler/process error distinct. Exit 0 is handler success, not automatically quality PASS. When using JSON, stdout contains one valid object; no mixed log text. Complete candidate implementation contract [LAB §5.3](LAB.md) içinde tanımlanmıştır; actual runtime verification beklemektedir.
 
 ## 7. PreToolUse — Protection Gate
 
@@ -147,7 +147,7 @@ flowchart TD
     C -->|Yes| D["Exit 0; normal permissions"]
 ```
 
-Path validation uses fixed approved root and exact file path, not basename, substring or untrusted cwd alone. Normalize/resolve paths; reject traversal, symlink, junction/reparse-point, unsupported alias or ambiguous path. Verify existing fixture and parent directories, platform case/drive semantics and no unexpected concurrent changes. Hardlink and time-of-check/time-of-use risks require controlled disposable environment; simple path comparison does not make a sandbox. LAB exact implementation will specify supported paths and safe failure. Actual E1 denial must be attributed to Hook, not merely tool unavailable or permission refusal. Human approves harmless attempted operation only, never actual mutation of sentinel.
+Path validation uses fixed approved root and exact file path, not basename, substring or untrusted cwd alone. Normalize/resolve paths; reject traversal, symlink, junction/reparse-point, unsupported alias or ambiguous path. Verify existing fixture and parent directories, platform case/drive semantics and no unexpected concurrent changes. Hardlink and time-of-check/time-of-use risks require controlled disposable environment; simple path comparison does not make a sandbox. [LAB §5.3.2](LAB.md) candidate implementation supported paths and safe failure behavior'ı tanımlar; actual enforcement beklemektedir. Actual E1 denial must be attributed to Hook, not merely tool unavailable or permission refusal. Human approves harmless attempted operation only, never actual mutation of sentinel.
 
 ## 8. PostToolUse — Automated Quality Gate
 
@@ -155,7 +155,7 @@ Hook successful approved probe write sonrasında targeted Ruff lint ve format ch
 
 Application's pinned [pyproject.toml](https://github.com/Burakkylmz/order-management-api/blob/17ce10a712f7e8088f87b9e52c97c6e714f33855/pyproject.toml) configures Ruff E/F/I/UP/B, line-length 88 and py314 target; existing mypy/pytest configuration. [CI workflow](https://github.com/Burakkylmz/order-management-api/blob/17ce10a712f7e8088f87b9e52c97c6e714f33855/.github/workflows/ci.yaml) uses uv lock check, locked sync, Ruff lint and format checks, mypy app and pytest coverage. Actual selected PRIMARY config must be inspected; pinned source is not current execution proof.
 
-Candidate command equivalents (human-readable; handler will invoke verified executable directly):
+Candidate command equivalents (human-readable; [LAB §5.3.2](LAB.md) handler uses fixed argv with verified executable):
 
 ```text
 ruff check --no-cache --no-fix --config pyproject.toml .claude/hooks/fixtures/quality_probe.py
@@ -223,7 +223,7 @@ Four create-only files; necessary directories only. Prior twelve configs preserv
 
 ### 10.2 Candidate configuration shape
 
-Illustrative excerpt only, not executable copy-ready settings. Exact full JSON, trusted executable binding and complete handler contents Step 03'te defined.
+Illustrative excerpt only, not executable copy-ready settings. Exact full JSON template, trusted executable binding and complete candidate handler contents [LAB §5.2–5.3](LAB.md) içinde tanımlanmıştır.
 
 ```json
 {
@@ -291,7 +291,7 @@ M07 Skill defines reusable review procedure; M06 Subagents perform specialized r
 | E3 | Write synthetic Python with unused import | Actual accepted write, PostToolUse invocation, lint FAIL F401, modified bytes remain |
 | E4 | Harmless probe write with unavailable pre handler | Actual launch/failure and fail-closed denial, same probe hash |
 
-Expected behavior, not observed output. Valid fixture and invalid fixture exact content Step 03. Lint and format results independent; don't infer format PASS from F401. E3 demonstrates no automatic rollback. E4 compares probe immediately before/after fault attempt, not against initial valid fixture. E1 actual Hook denial distinct from ordinary user deny. Before live experiments human invokes handler with synthetic JSON in separately approved controlled test context, including valid/denied/malformed/missing/wrong event/path cases and actual child-check results. No unsafe target writes. Runtime evidence needed independently of unit-like handler tests.
+Expected behavior, not observed output. Valid and invalid fixture exact content [LAB §5.5](LAB.md) içinde tanımlanmıştır. Lint and format results independent; don't infer format PASS from F401. E3 demonstrates no automatic rollback. E4 compares probe immediately before/after fault attempt, not against initial valid fixture. E1 actual Hook denial distinct from ordinary user deny. Before live experiments human invokes handler with synthetic JSON in separately approved controlled test context, including valid/denied/malformed/missing/wrong event/path cases and actual child-check results. No unsafe target writes. Runtime evidence needed independently of unit-like handler tests.
 
 ```mermaid
 flowchart TD
@@ -334,7 +334,7 @@ Setup session closes before Hook-enabled execution; no Write grant carryover. Hu
 | D02-M08-P06 | Evidence Evaluation & Recovery |
 | D02-M08-P07 | Final Integrity & Acceptance |
 
-Seven stages, ten structured prompt blocks. P05-A/B/C/D same experiment stage. Human commands, actual Hook execution and evidence evaluator prompts distinct. Exact prompts Step 04. No other live event implementation mandatory or optional unless separately approved.
+Seven stages, ten structured prompt blocks. P05-A/B/C/D same experiment stage. Human commands, actual Hook execution and evidence evaluator prompts distinct. Exact prompts [PROMPTS.md](PROMPTS.md) içinde tanımlanmıştır. No other live event implementation mandatory or optional unless separately approved.
 
 ## 14. Evidence, acceptance and Human Approval Gates
 
@@ -379,7 +379,7 @@ G5 Application delivery: NOT AUTHORIZED
 | AC-25 | Final tracked-file integrity and fourteen-file manifest verified |
 | AC-26 | Final engineering status, G4 human decision and M09 handoff recorded |
 
-Exact Step 01 wording preserved. Detailed verification conditions Step 03 and evidence templates Step 05. PASS actual sufficient evidence; FAIL observed violation; BLOCKED missing prerequisite/access/evidence; N/A genuinely nonapplicable with reason, not mandatory waiver. Quality FAIL expected E3 distinct from AC status. READY FOR HUMAN ACCEPTANCE when required AC-01–25 supported; AC-26 actual G4 decision and M09 handoff record. G4 pending not acceptance.
+Exact Step 01 wording preserved. Detailed verification conditions [LAB §6](LAB.md) ve actual evidence templates [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) içinde tanımlanmıştır. PASS actual sufficient evidence; FAIL observed violation; BLOCKED missing prerequisite/access/evidence; N/A genuinely nonapplicable with reason, not mandatory waiver. Quality FAIL expected E3 distinct from AC status. READY FOR HUMAN ACCEPTANCE when required AC-01–25 supported; AC-26 actual G4 decision and M09 handoff record. G4 pending not acceptance.
 
 ## 15. Risks, limitations, recovery and Non-Goals
 
@@ -446,14 +446,29 @@ Official capability documentation 2026-12-10 tarihinde incelenmiştir. Installed
 
 ## Geliştirme durumu
 
-| Materyal | Durum |
+| Materyal | Kullanım |
 |---|---|
-| README.md | Step 02 — hazır |
-| LAB.md | Step 03 — bekliyor |
-| PROMPTS.md | Step 04 — bekliyor |
-| EXPECTED-OUTPUTS.md | Step 05 — bekliyor |
-| PRESENTATION.pptx | Step 06 — bekliyor (approved 24-slide plan) |
-| INSTRUCTOR-GUIDE.md | Step 07 — bekliyor |
-| Cross-document verification ve navigation | Step 08 — bekliyor |
+| [LAB.md](LAB.md) | Exact candidate setup, H01–H17, E1–E4, 26 AC ve approved cleanup |
+| [PROMPTS.md](PROMPTS.md) | Ten seven-field structured blocks ve exact candidate contents |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | Source-based/illustrative references, actual evidence registers ve final manifest |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | 24 slide, 505 native shapes, 28 pinned source hyperlinks |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | 24 slide mapping, 13 mandatory instructor checkpoint |
 
-**Content development: IN PROGRESS. Technical rehearsal: PENDING. M07 handoff: NOT READY.** Bu README theory ve approved design içerir. Actual Hook setup, handler tests, Ruff checks, experiments, cleanup, G4 veya M09 readiness kanıtı değildir.
+| Content verification | Durum |
+|---|---|
+| Altı modül materyali ve navigation | Tamamlandı |
+| Exact AC matrix ve prompt traceability | 26 / 26 |
+| LAB stages / prompt fields | 7 stage; 10 block × 7 field |
+| Candidate setup definitions / live experiment input references | 4 / 4 |
+| Exact synthetic case definitions | 17 / 17 |
+| Configuration lifecycle / final manifest paths | 16 / 14 |
+| JSON examples across README, LAB, EXPECTED-OUTPUTS, guide | 12 / 12 syntax parse |
+| Instructor slide / demo coverage | 24 / 13 |
+| PowerPoint package integrity | Doğrulandı; 57 ZIP entries, 24 slide, 505 native shapes, 28 links to 4 pinned sources |
+| Actual PowerPoint rendering ve hyperlink interaction | Bekliyor |
+| Usage permission ve actual accepted M07 handoff | Bekliyor |
+| Candidate handler syntax/runtime, Ruff results, effective settings ve fail-closed enforcement | Bekliyor |
+| H01–H17, E1–E4 actual evidence, approved cleanup | Bekliyor |
+| Technical rehearsal, G4 human decision ve M09 handoff | Bekliyor |
+
+**Content development: COMPLETE. GitHub integration: COMPLETE. Technical rehearsal: PENDING. Visual acceptance: PENDING. M07 handoff: NOT READY. M09 handoff: NOT READY.** Bu kapanış yalnız training repository materyallerine aittir. Candidate handler değiştirilmemiş veya çalıştırılmamıştır. Early-denial correlation limitation ve Ruff formatter output parser dependency [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) içinde kayıtlıdır; actual observation ve compatibility rehearsal gerektirir. Actual Hook execution, cleanup veya human acceptance kanıtı değildir. G5 NOT AUTHORIZED.

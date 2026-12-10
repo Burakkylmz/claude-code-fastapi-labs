@@ -6,7 +6,7 @@
 |---|---|---|---|
 | [M06](module-06/README.md) | Subagents & Task Delegation | [LAB 06 — Specialized Engineering Agents](module-06/LAB.md) | Hazır |
 | [M07](module-07/README.md) | Skills & Reusable Engineering Workflows | [LAB 07 — Reusable Code Review Skill](module-07/LAB.md) | Hazır |
-| M08 | Hooks & Automated Quality Gates | Automated Engineering Controls | Planlandı |
+| [M08](module-08/README.md) | Hooks & Automated Quality Gates | [LAB 08 — Automated Engineering Controls](module-08/LAB.md) | Hazır |
 | M09 | Model Context Protocol (MCP) | External System Integration | Planlandı |
 | M10 | Integrated Agentic Software Engineering Project | Order Cancellation Feature | Planlandı |
 
@@ -44,6 +44,17 @@ M06 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Static review:
 
 M07 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Static review: 13 BR, 5 FB, 11 reference scenarios, 24 exact AC, 8 structured prompt block, 3 exact candidate Skill file, 4 mandatory experiment input, 24 slide ve 13 demo (11 mandatory, 2 optional). PowerPoint package integrity, 511 native shapes ve 28 hyperlink reference (4 pinned source targets) doğrulanmıştır; actual visual acceptance ve hyperlink interaction beklemektedir.
 
+## M08 — Materyaller
+
+- [Modül README](module-08/README.md)
+- [LAB](module-08/LAB.md)
+- [Prompts](module-08/PROMPTS.md)
+- [Expected Outputs](module-08/EXPECTED-OUTPUTS.md)
+- [PowerPoint](module-08/PRESENTATION.pptx)
+- [Instructor Guide](module-08/INSTRUCTOR-GUIDE.md)
+
+M08 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Static review: 26 exact AC, 7 stage, 10 structured prompt block, 70 field, 4 exact candidate file definition, 17 synthetic handler case, 4 mandatory experiment, 16 lifecycle path, 14 final manifest path, 24 slide ve 13 mandatory instructor checkpoint. PowerPoint package integrity, 505 native shapes ve 28 hyperlink reference (4 pinned source targets) doğrulanmıştır; actual visual acceptance ve hyperlink interaction beklemektedir.
+
 ## Runtime readiness ve handoff
 
 PRIMARY: actual M05 G4 accepted feature ve ayrı G5 authorized verified local commit, prior actual verification ve six-file M04 manifest. FALLBACK: pinned Order Confirmation reference, ayrı approved disposable copy, usage permission, verified M04 configuration ve technical rehearsal. İki başlangıç da henüz NOT VERIFIED. Otomatik fallback yok; prerequisites eksikse execution BLOCKED.
@@ -52,8 +63,10 @@ M06 mandatory workflow: three new approved agent definitions, effective discover
 
 M07 execution için actual accepted M06 handoff zorunludur; direct pinned fallback veya M06 bypass yok. M07 three new Skill files, separate discovery/N1/N2/P04 evaluation sessions, fresh A/B sessions, mode-specific effective reviewer controls, actual resource reads ve source verification gerektirir. Expected twelve-file configuration manifest, same Skill hashes, final integrity ve separate G4 human decision M08 candidate handoff için gereklidir. G5 NOT AUTHORIZED. M07 ve M08 runtime handoff NOT READY.
 
+M08 execution actual accepted M07 handoff gerektirir; direct pinned fallback bypass yok. Four exact setup files, human-bound settings, verified H01–H17, four fresh E1–E4 sessions, actual event/process/hash correlation, separate human cleanup ve G4 acceptance zorunludur. Twelve prior files preserved; two retained Hook files ve two approved temporary fixture removals sonrası fourteen-file manifest beklenir. Candidate handler syntax/runtime, Ruff parser compatibility, effective configuration ve fail-closed enforcement doğrulanmamıştır; early-denial unavailable IDs için actual outer trace gerekir. Retained settings automatically active değildir; probe removal sonrası general production policy olarak kullanılamaz. G5 NOT AUTHORIZED. M08 ve M09 runtime handoff NOT READY.
+
 ## Day 2 — Geliştirme durumu
 
-M06–M07 için altışar materyal hazırdır; M08–M10 planlandı. Application usage permission, actual baseline ve accepted handoffs, effective permission enforcement, actual Skill/reviewer invocations, experiment evidence, technical rehearsal, PowerPoint visual acceptance, G4 human acceptance ve M08 handoff beklemektedir. Day 1 ile toplam 42 modül materyali hazırdır; tüm eğitim tamamlanmış değildir.
+M06–M08 için altışar materyal hazırdır; M09–M10 planlandı. Application usage permission, actual baseline ve accepted handoffs, effective permission enforcement, actual Skill/reviewer/Hook execution, experiment/process evidence, approved cleanup, technical rehearsal, PowerPoint visual acceptance, G4 human acceptance ve M09 handoff beklemektedir. Day 1 ile toplam 48 modül materyali hazırdır; tüm eğitim tamamlanmış değildir.
 
 [Day 1 — Modül Rehberi](../day-1/README.md) · [Ortak Eğitim Standartları](../TRAINING-STANDARDS.md) · [Ana Sayfa](../README.md)
