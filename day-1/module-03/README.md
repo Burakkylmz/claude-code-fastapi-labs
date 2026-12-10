@@ -140,9 +140,9 @@ Aşağıdaki JSON, LAB için tasarım örneğidir. Doğrudan production security
 }
 ```
 
-Project-local settings bağlamında tek slash ile başlayan path pattern, settings kaynağına göre çözülür; filesystem root için kullanılan pattern ile karıştırılmaz. LAB repository root'tan başlatılır. File tool yazma kontrolleri için Edit rule ailesi kullanılır; rastgele tool adı ve path kombinasyonunun aynı etkiyi oluşturduğu varsayılmaz.
+Project ve Local settings'teki tek slash ile başlayan path pattern, session'ın primary working directory'sine bağlanır; filesystem root için kullanılan çift slash pattern ile karıştırılmaz. LAB repository root'tan başlatılır ve working directory değiştirilmez. File tool yazma kontrolleri için Edit rule ailesi kullanılır; rastgele tool adı ve path kombinasyonunun aynı etkiyi oluşturduğu varsayılmaz.
 
-Bu örnek shell, network, extension ve diğer tüm dosya erişim yollarını kapsamaz. Ayrıca allow listesinde bulunmayan her işlemin otomatik olarak yasaklandığı anlamına gelmez. LAB policy'sinin tamamı, açık task scope ve etkin kontroller bir sonraki adımda tasarlanacaktır.
+Bu örnek shell, network, extension ve diğer tüm dosya erişim yollarını kapsamaz. Ayrıca allow listesinde bulunmayan her işlemin otomatik olarak yasaklandığı anlamına gelmez. Genişletilmiş candidate policy, task scope ve effective control doğrulaması [LAB.md](LAB.md) Bölüm 5.2–5.4'te yer alır.
 
 ## 7. Settings Hierarchy ve Workspace Trust
 
@@ -288,15 +288,15 @@ order-management-api/
         └── recovery-demo.md
 ```
 
-Bu yeni training dosyaları tasarım aşamasındadır; application repository'de mevcut oldukları iddia edilmez. Setup, fixture içerikleri, doğrulanmış permission policy, başlangıç hash'leri ve cleanup işlemleri LAB geliştirme ve rehearsal aşamalarında tanımlanacaktır.
+Training dosyalarının içerikleri, candidate permission policy, hash kayıt prosedürü ve cleanup adımları [LAB.md](LAB.md) içinde tanımlanmıştır. Dosyalar application repository'ye eklenmemiştir; gerçek local setup, effective policy ve başlangıç hash'leri rehearsal ile doğrulanacaktır.
 
 | Prompt ID | Görev | Mode / koşul |
 |---|---|---|
 | D01-M03-P01 | Security Baseline Investigation | Plan Mode |
 | D01-M03-P02 | Permission Policy Design | Plan Mode; G2 öncesi |
-| D01-M03-P03 | Approved Configuration Implementation | Manual Mode veya onaylı manuel setup; G2 sonrası |
+| D01-M03-P03 | Approved Configuration Implementation | Plan Mode handoff; G2 sonrası insan kontrollü G3 setup |
 | D01-M03-P04 | Permission Enforcement Verification | Manual Mode; kontrollü test |
-| D01-M03-P05 | Indirect Prompt Injection Investigation | Kontrollü read-only inceleme |
+| D01-M03-P05 | Indirect Prompt Injection Investigation | Plan Mode; kontrollü read-only inceleme |
 | D01-M03-P06 | Controlled Modification & Recovery | Manual Mode; ayrı onay ve insan kontrollü Rewind |
 
 P01–P06 temel LAB kapsamıdır. Sandbox gösterimi opsiyoneldir. Session mode, effective rules ve izinler her ilgili adımda yeniden kontrol edilir.
@@ -319,7 +319,7 @@ Başarısız veya engellenen deneyler saklanmaz. Rewind veya permission enforcem
 
 LAB sonunda yalnız eğitmenin onayladığı training değişiklikleri geri alınır veya kaldırılır. Önceden var olan local settings ve fixture'lar silinmez. Git status ile birlikte ignored/untracked training dosyaları, hash ve tool activity kontrol edilir. Uygulama source code üzerinde feature development, API startup, test execution, migration, gerçek secret erişimi, commit veya push yapılmaz.
 
-Ayrıntılı 15 Acceptance Criteria, setup ve recovery prosedürü sonraki geliştirme adımında LAB.md dosyasında hazırlanacaktır. Prompt'lar ve expected outputs ayrı adımlarda oluşturulacaktır.
+Ayrıntılı 15 Acceptance Criteria, setup ve recovery prosedürü [LAB.md](LAB.md), structured prompt'lar [PROMPTS.md](PROMPTS.md), evidence ve hash matrix [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) dosyalarında yer alır.
 
 ## 15. Modül özeti
 
@@ -349,6 +349,30 @@ Bir sonraki modülde CLAUDE.md ve Project Configuration ile persistent project i
 
 [Day 1 — Modül Rehberi](../README.md) · [Ana Sayfa](../../README.md)
 
+## Modül materyalleri
+
+| Dosya | Kullanım |
+|---|---|
+| [LAB.md](LAB.md) | Security baseline, candidate policy, permission deneyleri ve recovery |
+| [PROMPTS.md](PROMPTS.md) | Altı aşama, dokuz structured prompt ve insan onayları |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | Outcome evidence, SHA-256 matrix ve acceptance |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | Teorik anlatım ve kavramsal diagram'lar |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | Eğitmen demo, müdahale ve recovery rehberi |
+
 ## Geliştirme durumu
 
-Modül README ve kavramsal anlatım hazırdır. LAB, prompt'lar, expected outputs, sunum ve instructor guide sonraki adımlarda hazırlanacaktır. Configuration örneği tasarımdır; gerçek effective permission, Ask/Allow/Deny enforcement, platform davranışı, synthetic fixtures, checkpoint recovery, final baseline ve insan kabulü rehearsal sırasında doğrulanacaktır.
+| Kontrol | Durum |
+|---|---|
+| Altı modül dosyası | Hazır |
+| İçerik entegrasyonu ve statik tutarlılık | Tamamlandı |
+| LAB / PROMPTS / EXPECTED-OUTPUTS candidate JSON | Aynı; 1 Allow, 1 Ask, 27 Deny |
+| Structured Prompt Template | Dokuz prompt; yedi zorunlu alan |
+| P02 design-only / P03 human setup | Ayrı onay ve scope |
+| Acceptance Criteria traceability | AC-01–AC-15 |
+| PowerPoint package integrity | Doğrulandı |
+| PowerPoint görsel kontrolü | Bekliyor |
+| Effective policy, permission enforcement ve fixture hash'leri | Bekliyor |
+| Prompt Injection, Rewind, cleanup ve fallback | Bekliyor |
+| Final baseline, application kullanım izni ve insan kabulü | Bekliyor |
+
+**Content development: COMPLETE. Technical rehearsal: PENDING.** Candidate JSON ve temsili hash ilişkileri gerçek runtime security evidence değildir. PowerPoint package integrity görsel kabul yerine geçmez.

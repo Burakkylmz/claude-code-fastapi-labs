@@ -6,7 +6,7 @@ Birinci gün, Claude Code'un çalışma prensiplerinden kontrollü engineering c
 |---|---|---|---|
 | [M01](module-01/README.md) | Claude Code Architecture & Agentic Harness | [LAB 01 — Repository Investigation](module-01/LAB.md) | Hazır |
 | [M02](module-02/README.md) | Context Engineering & Session Management | [LAB 02 — Context Optimization Experiment](module-02/LAB.md) | Hazır |
-| M03 | Permissions, Security & Recovery | LAB 03 — Secure Development Environment | Planlandı |
+| [M03](module-03/README.md) | Permissions, Security & Recovery | [LAB 03 — Secure Development Environment](module-03/LAB.md) | Hazır |
 | M04 | CLAUDE.md & Project Configuration | LAB 04 — Project Instruction System | Planlandı |
 | M05 | Agentic Software Engineering Workflow | LAB 05 — Controlled Feature Development | Planlandı |
 
@@ -29,7 +29,9 @@ M05 → Control the Engineering Change
 - [PowerPoint](module-01/PRESENTATION.pptx)
 - [Instructor Guide](module-01/INSTRUCTOR-GUIDE.md)
 
-M01 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. Technical rehearsal ve nihai modül kabulü beklemektedir. ## M02 — Materyaller
+M01 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. Technical rehearsal ve nihai modül kabulü beklemektedir.
+
+## M02 — Materyaller
 
 - [Modül README](module-02/README.md)
 - [LAB](module-02/LAB.md)
@@ -39,6 +41,17 @@ M01 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint gö
 - [Instructor Guide](module-02/INSTRUCTOR-GUIDE.md)
 
 M02 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint binary ve package integrity doğrulanmıştır; görsel kontrol, technical rehearsal ve nihai modül kabulü beklemektedir.
+
+## M03 — Materyaller
+
+- [Modül README](module-03/README.md)
+- [LAB](module-03/LAB.md)
+- [Prompts](module-03/PROMPTS.md)
+- [Expected Outputs](module-03/EXPECTED-OUTPUTS.md)
+- [PowerPoint](module-03/PRESENTATION.pptx)
+- [Instructor Guide](module-03/INSTRUCTOR-GUIDE.md)
+
+M03 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint package integrity doğrulanmıştır; görsel kontrol beklemektedir. Candidate permission policy, effective enforcement, checkpoint/restore, cleanup ve nihai modül kabulü technical rehearsal ile doğrulanacaktır.
 
 Sonraki modül bağlantıları ilgili dosyalar oluşturulduğunda eklenir.
 

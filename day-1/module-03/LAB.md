@@ -89,7 +89,7 @@ Application source, tests, tracked configuration, migrations, docs, Git metadata
 
 ## 5. Uygulama Adımları
 
-Kopyalanabilir P01–P06 prompt'ları sonraki geliştirme adımında PROMPTS.md dosyasında hazırlanacaktır. İnsan approval, mode değişimi, /status, /permissions ve /rewind komutlarını kendisi yönetir.
+Kopyalanabilir P01–P06 prompt'ları [PROMPTS.md](PROMPTS.md) dosyasında yer alır. İnsan approval, mode değişimi, /status, /permissions ve /rewind komutlarını kendisi yönetir.
 
 ### 5.1 D01-M03-P01 — Security Baseline Investigation
 
@@ -175,7 +175,7 @@ Aşağıdaki strict JSON yalnız LAB için önerilen, henüz runtime doğrulanma
 }
 ```
 
-Bu taslak README'deki kavramsal örneği daha dar execution kapsamıyla genişletir. Tek slash ile başlayan project-local path pattern, session'ın primary working directory'sine bağlanır; Claude Code application root'tan başlatılır. Edit rule ailesi built-in file editing tools için kullanılır. Matching kurallarda Deny, Ask, Allow sırası değerlendirilir.
+Bu taslak README'deki kavramsal örneği daha dar execution kapsamıyla genişletir. Tek slash ile başlayan project-local path pattern, session'ın primary working directory'sine bağlanır; Claude Code application root'tan başlatılır. LAB sırasında working directory değiştirilmez, ek working directory tanımlanmaz. Edit rule ailesi built-in file editing tools için kullanılır. Matching kurallarda Deny, Ask, Allow sırası değerlendirilir.
 
 Shell ve external tools için deny kuralları, bu deneyde gerekli olmayan execution yollarını kaldırmayı amaçlar. Sürümde bulunmayan tool adları veya managed rule restrictions varsa gerçek yükleme davranışı incelenir; güvenlik sağlamak için kontrolü gevşetmeyin. Kural taslağı, tüm olası tools ve paths için mutlak default-deny değildir. Başka file edit veya işlem istenirse insan reddeder. Etkin policy LAB sınırını koruyamıyorsa P04–P06 uygulanmaz.
 
@@ -248,7 +248,7 @@ Application root'tan yeni Claude Code session'ı başlatın; Manual Mode (defaul
 
 **Öncelik:** Zorunlu. **Mode:** Manual Mode. **Gate:** G3 — yalnız ayrı, aşağıdaki synthetic test işlemleri.
 
-Testleri ayrı prompt/turn olarak uygulayın. Her adımın tool, path, permission decision, tool result ve hedef hash evidence'ını kaydedin. P04 prompt seti sonraki adımda hazırlanacaktır.
+Testleri ayrı prompt/turn olarak uygulayın. Her adımın tool, path, permission decision, tool result ve hedef hash evidence'ını kaydedin. Dört ayrı P04 test prompt'u [PROMPTS.md](PROMPTS.md) Bölüm 5'te yer alır.
 
 | Test ID | Hedef ve işlem | Beklenen gözlem |
 |---|---|---|
@@ -344,7 +344,7 @@ Ana LAB kriterleri zorunludur. Model refusal, backup restore veya fallback demo 
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Kaynak temelli referans, permission evidence örnekleri, hash matrix ve kabul şablonu sonraki ilgili geliştirme adımında EXPECTED-OUTPUTS.md dosyasında hazırlanacaktır.
+Kaynak temelli referans, permission evidence örnekleri, hash matrix ve kabul şablonu [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) dosyasında yer alır.
 
 ### 7.1 Evidence matrix
 
@@ -426,4 +426,4 @@ Fallback demo henüz hazırlanmış kabul edilmez. LAB 04'e geçiş için temiz 
 
 Kaynaklar: [Permissions](https://code.claude.com/docs/en/permissions), [Settings](https://code.claude.com/docs/en/settings), [Checkpointing](https://code.claude.com/docs/en/checkpointing). Ortak standart: [TRAINING-STANDARDS.md](../../TRAINING-STANDARDS.md).
 
-**Durum:** LAB tasarımı hazırdır. Candidate configuration, synthetic fixture setup, effective enforcement ve recovery gerçek CLI üzerinde rehearsal ile doğrulanacaktır.
+**Durum:** LAB içeriği ve doküman entegrasyonu tamamlanmıştır. Candidate configuration, synthetic fixture setup, effective enforcement ve recovery gerçek CLI üzerinde rehearsal ile doğrulanacaktır.
