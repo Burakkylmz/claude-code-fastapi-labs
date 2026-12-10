@@ -329,3 +329,17 @@ Eğitim materyalleri modül bazlı ve kontrollü bir geliştirme süreciyle haz�
 ## Final Principle
 
 > Claude Code engineering süreçlerini hızlandırır. İnsanlar gereksinimleri tanımlar, yetki sınırlarını belirler, engineering evidence'ı değerlendirir ve nihai kararların sorumluluğunu taşır.
+
+## Lisans
+
+Copyright © 2026 Burak Yılmaz.
+
+Bu repository'deki özgün eğitim materyalleri, aksi açıkça belirtilmedikçe, [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) lisansı kapsamında sunulmaktadır.
+
+- Eğitim materyalleri, lisans koşullarına uygun olarak ticari olmayan amaçlarla kullanılabilir, paylaşılabilir ve uyarlanabilir.
+- Paylaşım sırasında uygun atıf yapılmalı, lisans bağlantısı belirtilmeli ve varsa yapılan değişiklikler açıklanmalıdır.
+- Lisansın izin vermediği ticari kullanımlar için hak sahibinden ayrıca izin alınmalıdır.
+
+Bu lisans, ayrı bir repository olan `order-management-api` uygulamasının kaynak koduna otomatik olarak uygulanmaz. Üçüncü taraf içerikleri kendi lisans koşullarına tabidir.
+
+Lisansın tam metni için [LICENSE](LICENSE) dosyasını ve [Creative Commons resmî lisans metnini](https://creativecommons.org/licenses/by-nc/4.0/legalcode) inceleyebilirsiniz.
