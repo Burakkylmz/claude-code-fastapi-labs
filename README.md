@@ -57,7 +57,7 @@ Birinci günün amacı Claude Code'un çalışma prensiplerini anlamak, agent da
 | [M01](day-1/module-01/README.md) | Claude Code Architecture & Agentic Harness | [Repository Investigation](day-1/module-01/LAB.md) |
 | [M02](day-1/module-02/README.md) | Context Engineering & Session Management | [Context Optimization Experiment](day-1/module-02/LAB.md) |
 | [M03](day-1/module-03/README.md) | Permissions, Security & Recovery | [Secure Development Environment](day-1/module-03/LAB.md) |
-| M04 | CLAUDE.md & Project Configuration | Project Instruction System |
+| [M04](day-1/module-04/README.md) | CLAUDE.md & Project Configuration | [Project Instruction System](day-1/module-04/LAB.md) |
 | M05 | Agentic Software Engineering Workflow | Controlled Feature Development |
 
 [Day 1 — Modül Rehberi](day-1/README.md)
@@ -317,13 +317,13 @@ Bu nedenle üretilen çıktıların birebir aynı olması beklenmez. Önemli ola
 ## Repository Status
 
 ```text
-Day 1 — M01–M03 içerik hazır; M04–M05 planlandı
+Day 1 — M01–M04 içerik hazır; M05 planlandı
 Day 2 — M06–M10 planlandı
 Integrated LAB — M10 kapsamında planlandı
 Technical Rehearsal — Pending
 ```
 
-M01, M02 ve M03 için altışar modül dosyası hazırdır; içerik entegrasyonu tamamlanmıştır. M01 PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. M02 ve M03 PowerPoint görsel kontrolü beklemektedir. Üç modül için Claude Code rehearsal, final application baseline ve nihai teknik kabul beklemektedir. Eğitim materyalleri modül bazlı geliştirilmeye devam edecektir.
+M01, M02, M03 ve M04 için altışar modül dosyası hazırdır; içerik entegrasyonu tamamlanmıştır. M01 PowerPoint görsel kontrolü eğitmen tarafından kabul edilmiştir. M02–M04 PowerPoint görsel kontrolü beklemektedir. Dört modül için Claude Code rehearsal, final application baseline ve nihai teknik kabul beklemektedir. M04 instruction system'in M05'e aktarılması gerçek verification ve ayrı insan kabulü gerektirir. Eğitim materyalleri modül bazlı geliştirilmeye devam edecektir.
 
 ## Final Principle
 

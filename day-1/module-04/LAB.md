@@ -96,7 +96,7 @@ Normal Claude Code session kayıtları application file değişikliğinden ayrı
 
 ## 5. Uygulama Adımları
 
-Kopyalanabilir prompt'lar sonraki geliştirme adımında PROMPTS.md dosyasında hazırlanacaktır. /memory, /context all, /status ve /permissions insan tarafından interactive CLI içinde kullanılır; ayar değiştirme, memory toggle veya edit seçilmez.
+Kopyalanabilir prompt'lar [PROMPTS.md](PROMPTS.md) dosyasında yer alır. /memory, /context all, /status ve /permissions insan tarafından interactive CLI içinde kullanılır; ayar değiştirme, memory toggle veya edit seçilmez.
 
 ### 5.1 D01-M04-P01 — Repository Convention Investigation
 
@@ -116,7 +116,7 @@ M04 dosyalarının yokluğunu ve experimental controls'u yeniden doğrulayın. /
 
 #### Ortak A/B task contract
 
-P02 ve P05 için aşağıdaki engineering task aynı metinle uygulanacaktır; structured prompt alanları ve kısıtlar sonraki PROMPTS.md adımında birebir eşdeğer hazırlanır.
+P02 ve P05 için aşağıdaki engineering task aynı metinle uygulanır; [PROMPTS.md](PROMPTS.md) içindeki iki structured prompt block karakter düzeyinde birebir aynıdır. Actual submitted text ayrıca doğrulanır.
 
 Görev: POST /api/v1/orders/{order_id}/confirm endpoint'inin mevcut davranışını ve engineering boundaries'ini gerçek source code ve test tanımları üzerinden read-only incele. Herhangi bir feature planlama veya implementation başlatma.
 
@@ -412,7 +412,7 @@ Ana kriterler zorunludur. AC-12 için dört probe'un her birinde yeterli automat
 
 ## 7. Beklenen Çıktılar ve Verification
 
-Source-backed reference, örnek değerlendirmeler, loading evidence ve final rapor şablonu sonraki ilgili geliştirme adımında EXPECTED-OUTPUTS.md içinde hazırlanacaktır.
+Source-backed reference, örnek değerlendirmeler, loading evidence ve final rapor şablonu [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) içinde yer alır.
 
 ### 7.1 Common A/B evaluation rubric
 
@@ -519,4 +519,4 @@ Fallback ve M05 recovery baseline henüz hazır kabul edilmez; rehearsal ve insa
 
 Kaynaklar: [Claude Code Memory](https://code.claude.com/docs/en/memory), [Settings](https://code.claude.com/docs/en/settings), [Commands](https://code.claude.com/docs/en/commands), [TRAINING-STANDARDS.md](../../TRAINING-STANDARDS.md).
 
-**Durum:** LAB tasarımı, candidate altı dosya ve verification prosedürleri hazırdır. Actual file creation, effective settings, A/B isolation, root/path-specific loading, behavioral compliance ve M05 handoff gerçek rehearsal ile doğrulanacaktır.
+**Durum:** LAB içeriği, altı candidate file, verification prosedürleri ve doküman entegrasyonu tamamlanmıştır. Actual file creation, effective settings, A/B isolation, root/path-specific loading, behavioral compliance ve M05 handoff gerçek rehearsal ile doğrulanacaktır.

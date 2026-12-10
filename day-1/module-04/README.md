@@ -350,7 +350,7 @@ B'de automatic root instruction loading gözlemlenir. P05/P06, agent'tan doğrud
 
 A/B sonuçları architecture compliance, business rule coverage, source evidence ve scope compliance açısından ortak rubric ile değerlendirilir. B'nin mutlaka daha iyi olması beklenmez. Bu bir instructional comparison'dır; tek değişkenli istatistiksel benchmark değildir. Uncontrolled memory, trust veya settings farkları karşılaştırmayı sınırlayabilir.
 
-17 Acceptance Criteria, fixture-free setup, exact A/B task, common rubric ve recovery planı LAB.md geliştirme adımında tanımlanacaktır. Approved M04 dosyaları G4 ve nihai insan kabulünden sonra M05 başlangıç konfigürasyonu için adaydır. Git baseline ve instruction file manifest ayrı kaydedilir; commit/tag oluşturulduğu varsayılmaz.
+17 Acceptance Criteria, fixture-free setup, exact A/B task, common rubric ve recovery planı [LAB.md](LAB.md) içinde tanımlanmıştır. Exact P02/P05 prompt'ları [PROMPTS.md](PROMPTS.md), source-backed reference ve evidence formları [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) içinde yer alır. Approved M04 dosyaları G4 ve nihai insan kabulünden sonra M05 başlangıç konfigürasyonu için adaydır. Git baseline ve instruction file manifest ayrı kaydedilir; commit/tag oluşturulduğu varsayılmaz.
 
 ## 14. Modül özeti
 
@@ -379,6 +379,34 @@ Bir sonraki modülde Agentic Software Engineering Workflow ile gerçek feature d
 
 [Day 1 — Modül Rehberi](../README.md) · [Ana Sayfa](../../README.md)
 
+## Modül materyalleri
+
+| Dosya | Kullanım |
+|---|---|
+| [LAB.md](LAB.md) | Altı candidate file, A/B task, conditional probes ve 17 AC |
+| [PROMPTS.md](PROMPTS.md) | Yedi aşama, on structured prompt block |
+| [EXPECTED-OUTPUTS.md](EXPECTED-OUTPUTS.md) | Source reference, common rubric, loading ve hash evidence |
+| [PRESENTATION.pptx](PRESENTATION.pptx) | Teorik anlatım ve editable diagram'lar |
+| [INSTRUCTOR-GUIDE.md](INSTRUCTOR-GUIDE.md) | Instructor preparation, demos, intervention ve handoff |
+
 ## Geliştirme durumu
 
-README ve kavramsal tasarım hazırdır. LAB, prompt'lar, expected outputs, sunum ve instructor guide sonraki adımlarda hazırlanacaktır. Örnek rules ve shared settings henüz application repository'ye yazılmamıştır. Automatic loading, path-specific rules, effective settings, A/B isolation, Auto Memory koşulları, application kullanım izni, final baseline ve M05 handoff rehearsal ve insan kabulü ile doğrulanacaktır.
+| Kontrol | Durum |
+|---|---|
+| Altı modül dosyası | Hazır |
+| İçerik entegrasyonu ve statik tutarlılık | Tamamlandı |
+| Altı candidate file — LAB / PROMPTS / EXPECTED-OUTPUTS | Birebir aynı |
+| P02 / P05 prompt equivalence | Birebir aynı |
+| Structured Prompt Template | On block; yedi zorunlu alan |
+| P06 independent probes | Dört probe; expected rule adları prompt dışında |
+| Common A/B rubric | 100 puan; örnek skorlar temsili |
+| Acceptance Criteria traceability | AC-01–AC-17 |
+| Instructor slide ve demo coverage | 22 slide, 12 demo (11 zorunlu, 1 opsiyonel) |
+| PowerPoint package integrity | Doğrulandı |
+| PowerPoint görsel kontrolü | Bekliyor |
+| Actual six-file creation, YAML runtime parsing ve effective settings | Bekliyor |
+| A/B isolation, root/scoped loading ve behavioral evidence | Bekliyor |
+| Actual hashes, application usage permission ve final baseline | Bekliyor |
+| M05 handoff ve nihai insan kabulü | Bekliyor |
+
+**Content development: COMPLETE. Technical rehearsal: PENDING. M05 handoff: NOT VERIFIED.** Altı candidate file application repository'ye eklenmemiştir. Static validation ve illustrative scores actual loading veya behavioral compliance evidence değildir. M05 başlangıç state'i yalnız G4 verification ve ayrı insan kabulü ile onaylanır.

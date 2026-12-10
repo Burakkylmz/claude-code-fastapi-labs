@@ -7,7 +7,7 @@ Birinci gün, Claude Code'un çalışma prensiplerinden kontrollü engineering c
 | [M01](module-01/README.md) | Claude Code Architecture & Agentic Harness | [LAB 01 — Repository Investigation](module-01/LAB.md) | Hazır |
 | [M02](module-02/README.md) | Context Engineering & Session Management | [LAB 02 — Context Optimization Experiment](module-02/LAB.md) | Hazır |
 | [M03](module-03/README.md) | Permissions, Security & Recovery | [LAB 03 — Secure Development Environment](module-03/LAB.md) | Hazır |
-| M04 | CLAUDE.md & Project Configuration | LAB 04 — Project Instruction System | Planlandı |
+| [M04](module-04/README.md) | CLAUDE.md & Project Configuration | [LAB 04 — Project Instruction System](module-04/LAB.md) | Hazır |
 | M05 | Agentic Software Engineering Workflow | LAB 05 — Controlled Feature Development | Planlandı |
 
 ## Çalışma akışı
@@ -52,6 +52,17 @@ M02 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint bin
 - [Instructor Guide](module-03/INSTRUCTOR-GUIDE.md)
 
 M03 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. PowerPoint package integrity doğrulanmıştır; görsel kontrol beklemektedir. Candidate permission policy, effective enforcement, checkpoint/restore, cleanup ve nihai modül kabulü technical rehearsal ile doğrulanacaktır.
+
+## M04 — Materyaller
+
+- [Modül README](module-04/README.md)
+- [LAB](module-04/LAB.md)
+- [Prompts](module-04/PROMPTS.md)
+- [Expected Outputs](module-04/EXPECTED-OUTPUTS.md)
+- [PowerPoint](module-04/PRESENTATION.pptx)
+- [Instructor Guide](module-04/INSTRUCTOR-GUIDE.md)
+
+M04 içerik geliştirme ve GitHub entegrasyonu tamamlanmıştır. Altı candidate file, P02/P05 prompt equivalence ve verification dokümanları statik olarak kontrol edilmiştir. PowerPoint package integrity doğrulanmıştır; görsel kontrol, effective settings, A/B isolation, root/scoped loading, actual hashes, technical rehearsal ve insan kabulü beklemektedir. M05 handoff henüz onaylanmış değildir.
 
 Sonraki modül bağlantıları ilgili dosyalar oluşturulduğunda eklenir.
 
