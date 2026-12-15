@@ -1,5 +1,7 @@
 # LAB 07 — Structured Prompts
 
+> **Canlı eğitim / copy-paste:** [TRAINING-PROMPTS.md](TRAINING-PROMPTS.md) dosyasını kullanın. Bu alternatif minimum manuel kayıtla çalışır; aşağıdaki ayrıntılı Enterprise Governance akışı ve formal acceptance koşulları korunmuştur.
+
 Module: **M07 — Skills & Reusable Engineering Workflows**
 
 Bu doküman [LAB 07](LAB.md) participant workflow'unu uygular; [M07 README](README.md) theory, [Eğitim Standartları](../../TRAINING-STANDARDS.md) ortak kurallardır. Seven stages, eight structured prompt blocks. P05-A/B aynı stage'in iki bağımsız preflight block'udur. Actual Skill activation insanın separate direct invocation'ıdır, model prompt'u değildir.
