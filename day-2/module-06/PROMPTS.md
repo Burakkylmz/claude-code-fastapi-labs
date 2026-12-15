@@ -1,5 +1,7 @@
 # LAB 06 — Structured Prompts
 
+> **Canlı eğitim / copy-paste:** [TRAINING-PROMPTS.md](TRAINING-PROMPTS.md) dosyasını kullanın. Bu alternatif minimum manuel kayıtla çalışır; aşağıdaki ayrıntılı Enterprise Governance akışı ve formal acceptance koşulları korunmuştur.
+
 Module: **M06 — Subagents & Task Delegation**
 
 Bu doküman [LAB 06](LAB.md) participant workflow'unu uygulamak için hazırlanmıştır. [M06 README](README.md) theoretical background, [Eğitim Standartları](../../TRAINING-STANDARDS.md) ortak kurallardır. Yedi structured stage, dokuz copyable prompt block içerir. P05-A/B/C tek P05 stage'inin üç bağımsız invocation block'udur; ayrı curriculum stage değildir.
