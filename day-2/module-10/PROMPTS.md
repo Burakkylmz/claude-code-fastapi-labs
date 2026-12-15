@@ -1,5 +1,7 @@
 # LAB 10 — Structured Prompts
 
+> **Canlı eğitim / copy-paste:** [TRAINING-PROMPTS.md](TRAINING-PROMPTS.md) dosyasını kullanın. Bu alternatif minimum manuel kayıtla çalışır; aşağıdaki ayrıntılı Enterprise Governance akışı ve formal acceptance koşulları korunmuştur.
+
 Module: **M10 — Integrated Agentic Software Engineering Project**  
 LAB: **Order Cancellation Feature**
 
