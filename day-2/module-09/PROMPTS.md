@@ -1,5 +1,7 @@
 # LAB 09 — Structured Prompts
 
+> **Canlı eğitim / copy-paste:** [TRAINING-PROMPTS.md](TRAINING-PROMPTS.md) dosyasını kullanın. Bu alternatif minimum manuel kayıtla çalışır; aşağıdaki ayrıntılı Enterprise Governance akışı ve formal acceptance koşulları korunmuştur.
+
 Module: **M09 — Model Context Protocol (MCP)**  
 LAB: **External System Integration**
 
