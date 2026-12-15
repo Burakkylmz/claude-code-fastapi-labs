@@ -1,7 +1,5 @@
 # M06 — Training Mode: Subagents
 
-Canlı eğitim için copy-paste akışı. Ayrıntılı governance akışı: [PROMPTS.md](PROMPTS.md). Bu alternatif, formal G4/G5 veya önceki modül acceptance kanıtı üretmez.
-
 **Başlangıç:** Eğitim amaçlı disposable `order-management-api` clone'unun root dizininde Claude Code aç. Gerçek müşteri verisi/secret bulunmamalı. Application kullanma izni ve effective permissions insan tarafından kontrol edilir. Mevcut M04 dosyalarını koru; M05 discount implementation yoksa mevcut Order Confirmation akışını kullan. Önceki LAB'ları yeniden çalıştırmak gerekmez. Setup için Default/Manual, review için Plan veya read-only tool kısıtları kullan. Kalıcı izin verme, bypass kullanma.
 
 ## P01 — Üç custom Subagent oluştur (Default/Manual)
@@ -56,4 +54,4 @@ Aynı oturumda sonuçlar mevcutsa aşağıdaki prompt'u kullan. Ayrı oturumlard
 Mevcut conversation'daki gerçek architecture, security ve test reviewer raporlarını birleştir. Duplicate/conflicting findings, source evidence, severity ve önerileri tablo halinde sun. Eksik gerçek rapor varsa hangi reviewer'ın eksik olduğunu belirt; sonuç uydurma. Review sonucu ile application readiness'i ayır. Dosya değişikliği, yeni delegation, test veya Git işlemi yapma. Dur.
 ```
 
-**Kontrol:** Üç agent dosyası, gerçek üç invocation ve kaynak referansları. İnsan `git status --short` ile scope'u kontrol eder. Application source değişmemeli. M07 için agent dosyaları kullanılabilir; formal M06 acceptance değildir.
+**Kontrol:** Üç agent dosyası, gerçek üç invocation ve kaynak referansları. İnsan `git status --short` ile scope'u kontrol eder. Application source değişmemeli. M07 için agent dosyaları kullanılabilir.

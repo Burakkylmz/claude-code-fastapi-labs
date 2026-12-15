@@ -1,7 +1,5 @@
 # M10 — Training Mode: Integrated Order Cancellation Project
 
-Canlı eğitim için doğrudan copy-paste akışı. Formal capstone ve governance: [PROMPTS.md](PROMPTS.md). Bu alternatif, M04–M09 evidence/handoff zincirini zorunlu tutmaz; tam governance acceptance veya production readiness kanıtı değildir.
-
 **Başlangıç:** Disposable, synthetic-only `order-management-api` clone'u, mevcut uv/.venv, Claude Code CLI ve Git. İnsan kullanım iznini, root/branch'i, `git status --short`, effective permissions, test isolation ve mevcut configuration'ı kontrol eder. Default/dev/production DB kullanılmaz. M08 demo Hook'u aktif olmamalıdır. Önceki M05 discount yoksa mevcut cancellation öncesi baseline ile çalış; varsa discount davranışını koru. Mevcut migration head'i source'dan tespit et; seeding revision dahil hiçbir eski revision'ı değiştirme. Beklenmeyen tracked değişiklik varsa dur. No bypass, persistent grants, network, dependency installation veya remote Git delivery.
 
 ## P00 — Optional live MCP requirement retrieval
@@ -98,7 +96,7 @@ uv --offline run --locked --no-sync pytest -q tests/domain/test_order.py tests/a
 uv --offline run --locked --no-sync pytest -q
 ```
 
-Bütün komutların gerçek sonuçlarını incele. Migration tests populated parent upgrade, FK/child data preservation, downgrade/rollback ve cancellation state persistence; concurrency tests race behavior; API tests repeated cancellation ve terminal mutations'ı gerçekten kapsamalı. Eksikse verification PASS deme. Ruff yalnız app/tests/migrations üzerinde çalıştırılır; M08 deliberately invalid fixture ve training Hook artifacts full governance quality scope'una dahil değildir.
+Bütün komutların gerçek sonuçlarını incele. Migration tests populated parent upgrade, FK/child data preservation, downgrade/rollback ve cancellation state persistence; concurrency tests race behavior; API tests repeated cancellation ve terminal mutations'ı gerçekten kapsamalı. Eksikse verification PASS deme. Ruff yalnız app/tests/migrations üzerinde çalıştırılır; M08 test fixture'ları ve Hook dosyaları bu kontrole dahil edilmez.
 
 ## P06 — Specialized Review (optional Skill/Subagents)
 
@@ -126,4 +124,4 @@ Mevcut cancellation implementation'ını read-only incele. Domain state machine,
 
 İnsan actual diff, test outputs, migration evidence, Hook ve reviewer sonuçlarını inceler. Başarısız test veya blocker varsa otomatik düzeltme yok; ayrı scoped plan ve onayla correction, sonra yeniden verification. Eğitim sonunda local commit opsiyoneldir; yalnız insan exact feature path listesine ayrı onay verirse insan terminalinde stage/commit yapar. Training .claude files, caches, database veya secrets stage edilmez. Push yapılmaz.
 
-**Sonuç:** Cancellation feature, tests ve actual human verification ana hedef. MCP/Subagent/Skill/Hook entegrasyonları fiilen gözlemlendiyse entegre demo; atlananlar NOT RUN. Formal M10 acceptance için orijinal governance dokümanındaki bütün ön koşullar ve acceptance criteria ayrıca tamamlanmalıdır.
+**Sonuç:** Cancellation feature, tests ve actual human verification ana hedef. MCP/Subagent/Skill/Hook entegrasyonları fiilen gözlemlendiyse entegre demo; atlananlar NOT RUN.

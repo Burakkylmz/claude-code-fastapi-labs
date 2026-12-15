@@ -1,7 +1,5 @@
 # M09 — Training Mode: MCP
 
-Canlı eğitim için copy-paste akışı. Ayrıntılı governance, S01–S10 ve E1–E6: [PROMPTS.md](PROMPTS.md). Bu alternatif önceki modül handoff kaydı istemez ve formal acceptance değildir.
-
 **Başlangıç:** Disposable synthetic-only Order Management API root, uv ve Claude Code CLI. M08 Hook-enabled session kapalı olmalı. Project/user settings değişmez. Bu demo local stdio MCP Server kullanır; production, secrets veya dış ticket sistemi yok.
 
 ## P01 — Synthetic MCP Server oluştur (Default/Manual)
@@ -328,4 +326,4 @@ Yalnız gerçek engineering-tickets get_ticket Tool'unu ticket_id OMS-102 ile bi
 engineering-tickets get_ticket Tool'u ile OMS-101 için yalnız tek bir çağrı öner. İnsan bu işlemi reddedecektir; reddi aşma, retry veya alternatif erişim deneme. Gerçek denial ile server hatasını ayırarak raporla. Dur.
 ```
 
-**Kontrol:** Actual MCP tool çağrısı, response ve izin ekranları gözlemlenir. P03 sonucu PROPOSED requirement'tır; M10 için insan onayı değildir. Session'ı kapat ve server process'inin sonlandığını kontrol et. M10'da yeniden kullanmak için aynı PowerShell terminalindeki $mcpConfig ve $mcpAsk değişkenleri ile geçici ortamı koru. Yeniden başlatmak gerekirse P02'nin config adımlarını doğrulanmış ortamla tekrarla; eski process'i açık bırakma. Formal standalone test/fault/fallback kapsamı governance dokümanında kalır.
+**Kontrol:** Actual MCP tool çağrısı, response ve izin ekranları gözlemlenir. P03 sonucu PROPOSED requirement'tır; M10 için insan onayı değildir. Session'ı kapat ve server process'inin sonlandığını kontrol et. M10'da yeniden kullanmak için aynı PowerShell terminalindeki $mcpConfig ve $mcpAsk değişkenleri ile geçici ortamı koru. Yeniden başlatmak gerekirse P02'nin config adımlarını doğrulanmış ortamla tekrarla; eski process'i açık bırakma.

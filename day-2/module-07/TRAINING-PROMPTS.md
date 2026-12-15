@@ -1,8 +1,6 @@
 # M07 — Training Mode: Skills
 
-Canlı eğitim için copy-paste akışı. Ayrıntılı governance akışı: [PROMPTS.md](PROMPTS.md).
-
-**Başlangıç:** Disposable, synthetic-only Order Management API root. M06'daki üç agent definition mevcut olmalı. Eksikse yalnız [M06 Training P01](../module-06/TRAINING-PROMPTS.md#p01--üç-custom-subagent-oluştur-defaultmanual) setup'ını çalıştır ve `/agents` ile doğrula; M05 feature veya formal handoff gerekmez. Mevcut application/configuration korunur. Normal one-time approvals kullan; bypass veya persistent grants yok.
+**Başlangıç:** Disposable, synthetic-only Order Management API root. M06'daki üç agent definition mevcut olmalı. Eksikse yalnız [M06 Training P01](../module-06/TRAINING-PROMPTS.md#p01--üç-custom-subagent-oluştur-defaultmanual) setup'ını çalıştır ve `/agents` ile doğrula. M05 feature gerekmez. Mevcut application/configuration korunur. Normal one-time approvals kullan; bypass veya persistent grants yok.
 
 ## P01 — Skill oluştur (Default/Manual)
 
@@ -63,4 +61,4 @@ Beklenen: iki reference okunur, gerçek test-reviewer çağrılır. Önceki revi
 
 İnsan yalnız read-only reviewer çağrılarına izin verir. Üç agent çağrısı gözlemlenmelidir; actual invocation yoksa başarısızlığı kaydet.
 
-**Kontrol:** `git status --short` ile yalnız beklenen setup değişikliklerini incele. Skill, permission mekanizması veya deterministik workflow değildir. M07 Training Mode, formal A/B ve handoff acceptance yerine geçmez.
+**Kontrol:** `git status --short` ile yalnız beklenen setup değişikliklerini incele. Skill, permission mekanizması veya deterministik workflow değildir.

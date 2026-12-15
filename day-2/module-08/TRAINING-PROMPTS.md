@@ -1,12 +1,12 @@
 # M08 — Training Mode: Hooks
 
-Canlı eğitim için copy-paste akışı. Ayrıntılı governance ve kapsamlı H01–H17/E1–E4 deneyleri: [PROMPTS.md](PROMPTS.md). Bu kısa demo yalnız Write/Edit event'lerini ve Ruff feedback'i gösterir; fail-closed infrastructure veya genel security enforcement kanıtı değildir.
+Bu uygulama Write/Edit event'lerini ve Ruff feedback'i gösterir; kapsamlı bir security sandbox sağlamaz.
 
-**Başlangıç:** Disposable synthetic-only `order-management-api` root, hazır uv/.venv ve Ruff. M06/M07 handoff gerekmez. Mevcut .claude/settings.json değişmez. İnsan önce `git status --short`, `uv --offline run --locked --no-sync ruff --version` ve effective Hook/settings sources'u kontrol eder. Beklenmeyen aktif Hook, izin veya ortam sorunu varsa dur. Setup Default/Manual ve yeni ayrı oturum; normal tek seferlik approvals.
+**Başlangıç:** Disposable synthetic-only `order-management-api` root, hazır uv/.venv ve Ruff. Mevcut .claude/settings.json değişmez. İnsan önce `git status --short`, `uv --offline run --locked --no-sync ruff --version` ve effective Hook/settings sources'u kontrol eder. Beklenmeyen aktif Hook, izin veya ortam sorunu varsa dur. Setup Default/Manual ve yeni ayrı oturum; normal tek seferlik approvals.
 
 ## P01 — Hook setup (Default/Manual; Hook henüz aktif değil)
 
-Aşağıdaki prompt'u eksiksiz kopyala. Bu alternatif yalnız `.claude/hooks/training-*` dosyalarını kullanır ve governance Hook dosyalarını değiştirmez.
+Aşağıdaki prompt'u eksiksiz kopyala. Yalnız `.claude/hooks/training-*` dosyaları oluşturulur; mevcut Hook dosyaları değiştirilmez.
 
 ```text
 Order Management API için güvenli, synthetic-only bir PreToolUse/PostToolUse demo'su hazırla. Yalnız şu dört yeni path'i oluştur:
