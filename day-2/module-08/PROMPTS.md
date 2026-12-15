@@ -1,5 +1,7 @@
 # LAB 08 — Structured Prompts
 
+> **Canlı eğitim / copy-paste:** [TRAINING-PROMPTS.md](TRAINING-PROMPTS.md) dosyasını kullanın. Bu alternatif minimum manuel kayıtla çalışır; aşağıdaki ayrıntılı Enterprise Governance akışı ve formal acceptance koşulları korunmuştur.
+
 Module: **M08 — Hooks & Automated Quality Gates**  
 LAB: **Automated Engineering Controls**
 
